@@ -23,7 +23,7 @@ const MOOD={
 };
 
 function estilo(){
-  return {
+  const _e = {
     version:8,
     sources:{
       sat:{type:'raster',tiles:[SAT],tileSize:256,maxzoom:19,attribution:'Imagem © Esri, Maxar, Earthstar'},
@@ -48,6 +48,7 @@ function estilo(){
     terrain:{source:'dem',exaggeration:1.2},
     light:{anchor:'map',color:'#fff3d4',intensity:0.5,position:[1.4,120,58]}
   };
+  return _e;
 }
 
 // esconde prédios do OSM que brigariam com o modelo:
@@ -132,12 +133,13 @@ function addMonumento(p){
       // MapLibre v4: a matriz correta vem em args.defaultProjectionData.mainMatrix
       const raw=(arg&&arg.defaultProjectionData&&arg.defaultProjectionData.mainMatrix)?arg.defaultProjectionData.mainMatrix:arg;
       const rotX=new THREE.Matrix4().makeRotationAxis(new THREE.Vector3(1,0,0),Math.PI/2);
-      const rotZ=new THREE.Matrix4().makeRotationAxis(new THREE.Vector3(0,0,1),T.rot);
+      // orient gira o modelo em torno do EIXO VERTICAL (Y, model up), antes do rotX que leva Y->cima do mapa
+      const rotY=new THREE.Matrix4().makeRotationAxis(new THREE.Vector3(0,1,0),T.rot);
       const m=new THREE.Matrix4().fromArray(raw);
       const l=new THREE.Matrix4()
         .makeTranslation(T.x,T.y,T.z)
         .scale(new THREE.Vector3(T.scale,-T.scale,T.scale))
-        .multiply(rotX).multiply(rotZ);
+        .multiply(rotX).multiply(rotY);
       mon.cam.projectionMatrix=m.multiply(l);
       mon.renderer.resetState();
       try{ Monumentos3D.animar(mon.id,grupo,(performance.now()-mon.t0)/1000); }catch(_){}
