@@ -1,0 +1,905 @@
+{
+  "nota": "Estimativa por pessoa sem transporte. Zero indica passeio público ou vista externa. Nos mercados e cafés, o valor sugere consumo opcional. Confirmar tarifas, horários, clima e acesso em 2027. Coordenadas aproximadas do ponto de interesse, não necessariamente da bilheteria.",
+  "passeios": [
+    {
+      "id": "torre_belem",
+      "pais": "portugal",
+      "cidade": "Lisboa",
+      "nome": "Torre de Belém",
+      "coord": [
+        38.6916,
+        -9.216
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Contorne a torre pelo jardim e veja a maré mudar a paisagem.",
+      "curiosidades": [
+        "Guarda o Tejo",
+        "É manuelina",
+        "Tem um baluarte",
+        "Integra a lista da UNESCO"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 0,
+      "landmark3d": "torre_belem",
+      "vegetacao": "gramado ribeirinho",
+      "texto": "À beira do Tejo, a Torre de Belém tem cordas e nós esculpidos na pedra, marcas do estilo manuelino. Do jardim, siga a linha baixa do baluarte até as guaritas que avançam sobre a água.",
+      "dica": "Vá na maré alta para ver a água cercar a base da torre."
+    },
+    {
+      "id": "lx_factory",
+      "pais": "portugal",
+      "cidade": "Lisboa",
+      "nome": "LX Factory",
+      "coord": [
+        38.7035,
+        -9.1788
+      ],
+      "tipo": "criativo",
+      "perfil": "richard",
+      "resumo": "Compare as vitrines independentes e faça uma pausa para café.",
+      "curiosidades": [
+        "Fica em Alcântara",
+        "Ocupa antigas fábricas",
+        "Tem arte urbana",
+        "Abriga a livraria Ler Devagar"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 6,
+      "landmark3d": null,
+      "vegetacao": "pátios arborizados",
+      "texto": "Sob a Ponte 25 de Abril, as ruas da antiga fábrica de Alcântara passam entre fachadas cobertas de murais. Na livraria Ler Devagar, uma bicicleta alada paira diante das estantes que sobem até o teto.",
+      "dica": "Entre pela Rua Rodrigues de Faria e reserve tempo para a livraria."
+    },
+    {
+      "id": "regaleira",
+      "pais": "portugal",
+      "cidade": "Sintra",
+      "nome": "Quinta da Regaleira",
+      "coord": [
+        38.7963,
+        -9.4265
+      ],
+      "tipo": "jardim",
+      "perfil": "kelly",
+      "resumo": "Desça a escada em espiral do Poço Iniciático e explore as grutas.",
+      "curiosidades": [
+        "Tem túneis",
+        "Há uma capela",
+        "Luigi Manini desenhou o conjunto",
+        "O palácio tem torres"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 20,
+      "landmark3d": null,
+      "vegetacao": "samambaias e bosque",
+      "texto": "Na encosta de Sintra, caminhos entre samambaias levam a grutas e pequenas torres de pedra. No Poço Iniciático, a escada em espiral desce em torno de um vazio onde a luz do dia vai diminuindo.",
+      "dica": "Use calçados com boa aderência para os degraus úmidos."
+    },
+    {
+      "id": "sagrada_familia",
+      "pais": "espanha",
+      "cidade": "Barcelona",
+      "nome": "Sagrada Família",
+      "coord": [
+        41.4036,
+        2.1744
+      ],
+      "tipo": "arquitetura",
+      "perfil": "ambos",
+      "resumo": "Procure as colunas que se abrem como árvores na nave.",
+      "curiosidades": [
+        "Começou em 1882",
+        "Gaudí assumiu em 1883",
+        "É uma basílica",
+        "Tem fachada da Natividade"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 30,
+      "landmark3d": "sagrada_familia",
+      "vegetacao": "plátanos urbanos",
+      "texto": "Na fachada da Natividade, procure pássaros e folhas entre as figuras de pedra. Lá dentro, as colunas se ramificam como árvores e a luz dos vitrais colore o piso da nave.",
+      "dica": "Prefira a tarde para ver os tons quentes dos vitrais a oeste."
+    },
+    {
+      "id": "boqueria",
+      "pais": "espanha",
+      "cidade": "Barcelona",
+      "nome": "Mercado da Boqueria",
+      "coord": [
+        41.3817,
+        2.1716
+      ],
+      "tipo": "mercado",
+      "perfil": "richard",
+      "resumo": "Peça uma tapa em espanhol e observe como as bancas disputam atenção.",
+      "curiosidades": [
+        "Fica na Rambla",
+        "Também se chama Sant Josep",
+        "Tem cobertura metálica",
+        "Vende pescado fresco"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 10,
+      "landmark3d": null,
+      "vegetacao": "árvores da Rambla",
+      "texto": "A poucos passos da Rambla, o arco de ferro da Boqueria dá passagem a bancas de frutas, azeitonas e presuntos. Siga até a peixaria central para ver lulas e mariscos arrumados sobre o gelo.",
+      "dica": "Vá de manhã e leve uma sacola para as compras."
+    },
+    {
+      "id": "toledo",
+      "pais": "espanha",
+      "cidade": "Toledo",
+      "nome": "Ponte de San Martín",
+      "coord": [
+        39.8569,
+        -4.0334
+      ],
+      "tipo": "medieval",
+      "perfil": "kelly",
+      "resumo": "Fotografe as torres de pedra contra o céu do entardecer.",
+      "curiosidades": [
+        "Cruza o Tejo",
+        "Tem cinco arcos",
+        "É medieval",
+        "Possui torres nas extremidades"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 0,
+      "landmark3d": null,
+      "vegetacao": "mata ciliar",
+      "texto": "Cinco arcos de pedra atravessam o Tejo entre as duas torres da ponte medieval de Toledo. Pare no meio da travessia para acompanhar a curva do rio entre as encostas rochosas.",
+      "dica": "Atravesse até a margem oposta ao centro para fotografar as muralhas."
+    },
+    {
+      "id": "coliseu",
+      "pais": "italia",
+      "cidade": "Roma",
+      "nome": "Coliseu",
+      "coord": [
+        41.8902,
+        12.4922
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Percorra as arquibancadas e imagine a arena vista de cada nível.",
+      "curiosidades": [
+        "Anfiteatro Flávio",
+        "Inaugurado em 80 d.C.",
+        "Tinha gladiadores",
+        "Há galerias subterrâneas"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 20,
+      "landmark3d": "coliseu",
+      "vegetacao": "pinheiros mansos",
+      "texto": "Das arquibancadas do Coliseu, vê-se o emaranhado de corredores que ficava sob a arena. Ali, animais e cenários aguardavam a subida até o piso onde se apresentavam os gladiadores.",
+      "dica": "Confira se o ingresso inclui os subterrâneos antes de reservar."
+    },
+    {
+      "id": "campo_fiori",
+      "pais": "italia",
+      "cidade": "Roma",
+      "nome": "Campo de’ Fiori",
+      "coord": [
+        41.8955,
+        12.4722
+      ],
+      "tipo": "mercado",
+      "perfil": "richard",
+      "resumo": "Treine italiano pedindo fruta de manhã e volte para ver os bares à noite.",
+      "curiosidades": [
+        "É uma praça",
+        "Tem feira matinal",
+        "Há uma estátua de Bruno",
+        "Fica perto do Tibre"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 7,
+      "landmark3d": null,
+      "vegetacao": "vasos e flores",
+      "texto": "Pela manhã, as bancas de verduras e flores se espalham em torno da estátua encapuzada de Giordano Bruno. Depois de percorrer a feira, siga o cheiro de pão até uma das padarias da praça.",
+      "dica": "Vá de segunda a sábado, antes do almoço, para pegar a feira."
+    },
+    {
+      "id": "ponte_vecchio",
+      "pais": "italia",
+      "cidade": "Florença",
+      "nome": "Ponte Vecchio",
+      "coord": [
+        43.768,
+        11.2531
+      ],
+      "tipo": "medieval",
+      "perfil": "kelly",
+      "resumo": "Veja as vitrines de joias e o reflexo das casas no Arno.",
+      "curiosidades": [
+        "Tem três arcos",
+        "É medieval",
+        "Abriga ourives",
+        "O Corredor Vasariano passa acima"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 0,
+      "landmark3d": null,
+      "vegetacao": "margens arborizadas",
+      "texto": "Entre as vitrines das joalherias da Ponte Vecchio, uma abertura no centro revela o Arno. Da vizinha Ponte Santa Trinita, dá para ver as pequenas construções suspensas sobre o rio.",
+      "dica": "Ao entardecer, fotografe a ponte a partir da Ponte Santa Trinita."
+    },
+    {
+      "id": "torre_eiffel",
+      "pais": "franca",
+      "cidade": "Paris",
+      "nome": "Torre Eiffel",
+      "coord": [
+        48.8584,
+        2.2945
+      ],
+      "tipo": "arquitetura",
+      "perfil": "ambos",
+      "resumo": "Observe a estrutura de ferro a partir do Campo de Marte.",
+      "curiosidades": [
+        "Aberta em 1889",
+        "Tem quatro pilares",
+        "Fica junto ao Sena",
+        "Foi feita para uma exposição"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 0,
+      "landmark3d": "torre_eiffel",
+      "vegetacao": "gramados e alamedas",
+      "texto": "Do alto do Trocadéro, a Torre Eiffel aparece inteira, com o Campo de Marte ao fundo. Atravesse o Sena e chegue perto de um dos pilares para ver como as peças de ferro se cruzam em arcos.",
+      "dica": "Para subir até o topo, confira o andar indicado no ingresso."
+    },
+    {
+      "id": "station_f",
+      "pais": "franca",
+      "cidade": "Paris",
+      "nome": "Station F",
+      "coord": [
+        48.834,
+        2.3709
+      ],
+      "tipo": "tecnologia",
+      "perfil": "richard",
+      "resumo": "Veja o antigo galpão ferroviário por fora e pesquise eventos abertos.",
+      "curiosidades": [
+        "Campus de startups",
+        "Antiga Halle Freyssinet",
+        "Abriu em 2017",
+        "Fica no 13º distrito"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 0,
+      "landmark3d": null,
+      "vegetacao": "canteiros urbanos",
+      "texto": "No 13º arrondissement, a Station F ocupa o antigo galpão ferroviário da Halle Freyssinet. Caminhe junto à fachada para apreciar a leveza das curvas de concreto e o reflexo dos prédios vizinhos no vidro.",
+      "dica": "Siga pela praça Alan Turing para observar o edifício por fora."
+    },
+    {
+      "id": "notre_dame",
+      "pais": "franca",
+      "cidade": "Paris",
+      "nome": "Notre-Dame",
+      "coord": [
+        48.853,
+        2.3499
+      ],
+      "tipo": "gótico",
+      "perfil": "kelly",
+      "resumo": "Enquadre as torres da praça e siga a pé pelas margens da ilha.",
+      "curiosidades": [
+        "Fica na Île de la Cité",
+        "Tem rosáceas",
+        "Usa arcobotantes",
+        "Tem duas torres frontais"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 0,
+      "landmark3d": null,
+      "vegetacao": "árvores do Sena",
+      "texto": "Na praça diante de Notre-Dame, os três portais esculpidos convidam a uma leitura de perto. Contorne a catedral pela margem do Sena para ver os arcobotantes em volta da cabeceira e a flecha acima do telhado.",
+      "dica": "Leve um binóculo pequeno para observar as esculturas da fachada."
+    },
+    {
+      "id": "brandemburgo",
+      "pais": "alemanha",
+      "cidade": "Berlim",
+      "nome": "Portão de Brandemburgo",
+      "coord": [
+        52.5163,
+        13.3777
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Atravesse o portão a pé rumo ao Tiergarten.",
+      "curiosidades": [
+        "Tem uma quadriga",
+        "Possui cinco passagens",
+        "É neoclássico",
+        "Fica na Pariser Platz"
+      ],
+      "melhor_estacao": "verao",
+      "custo_aprox_eur": 0,
+      "landmark3d": "brandemburgo",
+      "vegetacao": "bosque urbano",
+      "texto": "Na Pariser Platz, a quadriga de bronze se destaca acima das colunas do Portão de Brandemburgo. Atravesse uma das cinco passagens e procure, ao longe, a figura dourada da Coluna da Vitória.",
+      "dica": "Chegue cedo para fotografar o portão com a praça mais vazia."
+    },
+    {
+      "id": "east_side",
+      "pais": "alemanha",
+      "cidade": "Berlim",
+      "nome": "East Side Gallery",
+      "coord": [
+        52.505,
+        13.4397
+      ],
+      "tipo": "arte",
+      "perfil": "richard",
+      "resumo": "Escolha três murais e compare como cada artista fala de liberdade.",
+      "curiosidades": [
+        "Trecho do Muro",
+        "Fica junto ao Spree",
+        "Tem mais de 1 km",
+        "Recebeu pinturas em 1990"
+      ],
+      "melhor_estacao": "verao",
+      "custo_aprox_eur": 0,
+      "landmark3d": null,
+      "vegetacao": "grama ribeirinha",
+      "texto": "À margem do Spree, mais de um quilômetro do Muro de Berlim virou uma galeria a céu aberto. Entre os murais, um Trabant parece romper o concreto e avançar sobre a calçada.",
+      "dica": "Comece na estação Ostbahnhof e caminhe em direção à ponte Oberbaum."
+    },
+    {
+      "id": "neuschwanstein",
+      "pais": "alemanha",
+      "cidade": "Schwangau",
+      "nome": "Castelo de Neuschwanstein",
+      "coord": [
+        47.5576,
+        10.7498
+      ],
+      "tipo": "castelo",
+      "perfil": "kelly",
+      "resumo": "Reserve a visita ao castelo que recria uma Idade Média imaginária.",
+      "curiosidades": [
+        "Obra de Luís II",
+        "Iniciado em 1869",
+        "Inspiração wagneriana",
+        "Fica na Baviera"
+      ],
+      "melhor_estacao": "verao",
+      "custo_aprox_eur": 25,
+      "landmark3d": null,
+      "vegetacao": "coníferas alpinas",
+      "texto": "Acima das matas de Schwangau, as torres de Neuschwanstein despontam contra os Alpes. Na subida desde Hohenschwangau, as aberturas entre as árvores revelam aos poucos as montanhas e os lagos da região.",
+      "dica": "Deixe folga entre a chegada à vila e o horário da visita ao castelo."
+    },
+    {
+      "id": "moinho_holandes",
+      "pais": "paises_baixos",
+      "cidade": "Kinderdijk",
+      "nome": "Moinhos de Kinderdijk",
+      "coord": [
+        51.8833,
+        4.6333
+      ],
+      "tipo": "paisagem",
+      "perfil": "ambos",
+      "resumo": "Siga pelo caminho público entre canais e moinhos.",
+      "curiosidades": [
+        "São 19 moinhos históricos",
+        "Controlavam a água",
+        "Há diques",
+        "Patrimônio da UNESCO"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 0,
+      "landmark3d": "moinho_holandes",
+      "vegetacao": "juncos e prados",
+      "texto": "Em Kinderdijk, fileiras de moinhos acompanham os canais que drenam as terras baixas. Percorra os diques a pé e observe como as pás e os telhados de palha se duplicam na água calma.",
+      "dica": "Leve um corta-vento para o trecho aberto entre os canais."
+    },
+    {
+      "id": "markthal",
+      "pais": "paises_baixos",
+      "cidade": "Roterdã",
+      "nome": "Markthal",
+      "coord": [
+        51.92,
+        4.4868
+      ],
+      "tipo": "mercado",
+      "perfil": "richard",
+      "resumo": "Experimente uma especialidade e estude a sinalização das bancas.",
+      "curiosidades": [
+        "Abriu em 2014",
+        "Tem apartamentos",
+        "O teto é ilustrado",
+        "O edifício forma um arco"
+      ],
+      "melhor_estacao": "verao",
+      "custo_aprox_eur": 12,
+      "landmark3d": null,
+      "vegetacao": "canteiros urbanos",
+      "texto": "No Markthal, as bancas de queijos e especiarias ficam sob um grande arco residencial. Olhe para cima e procure as janelas dos apartamentos entre as frutas e flores gigantes do teto.",
+      "dica": "Entre por uma ponta e saia pela outra, em direção às Casas Cubo."
+    },
+    {
+      "id": "magere_brug",
+      "pais": "paises_baixos",
+      "cidade": "Amsterdã",
+      "nome": "Magere Brug",
+      "coord": [
+        52.3637,
+        4.9023
+      ],
+      "tipo": "romântico",
+      "perfil": "kelly",
+      "resumo": "Espere as luzes da ponte se refletirem na água.",
+      "curiosidades": [
+        "Cruza o Amstel",
+        "É levadiça",
+        "É branca",
+        "Tem estrutura de madeira"
+      ],
+      "melhor_estacao": "verao",
+      "custo_aprox_eur": 0,
+      "landmark3d": null,
+      "vegetacao": "olmos ribeirinhos",
+      "texto": "Sobre o Amstel, a estrutura branca de madeira da Magere Brug emoldura a passagem dos barcos. Ao anoitecer, pequenas lâmpadas desenham o contorno da ponte e deixam riscos de luz no rio.",
+      "dica": "Fique na margem do Amstel ao anoitecer para ver a ponte iluminada."
+    },
+    {
+      "id": "big_ben",
+      "pais": "reino_unido",
+      "cidade": "Londres",
+      "nome": "Big Ben",
+      "coord": [
+        51.5007,
+        -0.1246
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Veja o relógio da ponte de Westminster e escute as badaladas.",
+      "curiosidades": [
+        "Big Ben é o sino",
+        "A torre se chama Elizabeth",
+        "Há quatro mostradores",
+        "Integra o Parlamento"
+      ],
+      "melhor_estacao": "verao",
+      "custo_aprox_eur": 0,
+      "landmark3d": "big_ben",
+      "vegetacao": "árvores do Tâmisa",
+      "texto": "Da ponte de Westminster, o relógio da Elizabeth Tower se ergue sobre o Tâmisa junto às fachadas do Parlamento. Big Ben é o nome do grande sino que marca as horas lá dentro.",
+      "dica": "Chegue alguns minutos antes da hora cheia para ouvir as badaladas."
+    },
+    {
+      "id": "borough",
+      "pais": "reino_unido",
+      "cidade": "Londres",
+      "nome": "Borough Market",
+      "coord": [
+        51.5055,
+        -0.091
+      ],
+      "tipo": "mercado",
+      "perfil": "richard",
+      "resumo": "Pratique inglês conversando sobre a origem dos produtos.",
+      "curiosidades": [
+        "Fica em Southwark",
+        "Perto da London Bridge",
+        "Há trilhos acima",
+        "Tem queijarias"
+      ],
+      "melhor_estacao": "verao",
+      "custo_aprox_eur": 16,
+      "landmark3d": null,
+      "vegetacao": "vasos urbanos",
+      "texto": "Sob as estruturas de ferro do Borough Market, o aroma de pão quente se mistura ao de queijo derretido. Passe pelas bancas de queijos britânicos e escolha algo para um piquenique à beira do Tâmisa.",
+      "dica": "Desça na estação London Bridge e siga as placas para o mercado."
+    },
+    {
+      "id": "tower_bridge",
+      "pais": "reino_unido",
+      "cidade": "Londres",
+      "nome": "Tower Bridge",
+      "coord": [
+        51.5055,
+        -0.0754
+      ],
+      "tipo": "arquitetura",
+      "perfil": "kelly",
+      "resumo": "Cruze a calçada pública entre as torres em estilo neogótico.",
+      "curiosidades": [
+        "Abriu em 1894",
+        "Tem duas torres",
+        "Cruza o Tâmisa",
+        "O vão central abre"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 0,
+      "landmark3d": null,
+      "vegetacao": "jardins da margem",
+      "texto": "Duas torres de pedra sustentam as passarelas altas da Tower Bridge. Pelo piso de vidro, dá para acompanhar os ônibus vermelhos lá embaixo e os barcos que cruzam o Tâmisa.",
+      "dica": "Consulte a programação de aberturas da ponte para ver o vão se elevar."
+    },
+    {
+      "id": "partenon",
+      "pais": "grecia",
+      "cidade": "Atenas",
+      "nome": "Partenon e Acrópole",
+      "coord": [
+        37.9715,
+        23.7267
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Suba cedo para ver o mármore do templo sob luz suave.",
+      "curiosidades": [
+        "Dedicado a Atena",
+        "Século V a.C.",
+        "Usa mármore pentélico",
+        "Tem colunas dóricas"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 30,
+      "landmark3d": "partenon",
+      "vegetacao": "oliveiras mediterrâneas",
+      "texto": "Ao passar pelos Propileus, o Partenon surge no alto da Acrópole, com suas colunas de mármore recortadas contra o céu. Caminhe até o Erecteion para ver as figuras femininas que sustentam o teto da varanda.",
+      "dica": "Leve água e use solado aderente nas pedras polidas."
+    },
+    {
+      "id": "monastiraki",
+      "pais": "grecia",
+      "cidade": "Atenas",
+      "nome": "Praça Monastiraki",
+      "coord": [
+        37.976,
+        23.7257
+      ],
+      "tipo": "mercado",
+      "perfil": "richard",
+      "resumo": "Explore o comércio das ruelas e pare para um café gelado.",
+      "curiosidades": [
+        "Tem estação de metrô",
+        "Há uma antiga mesquita",
+        "Perto da Biblioteca de Adriano",
+        "Dá vista para a Acrópole"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 7,
+      "landmark3d": null,
+      "vegetacao": "árvores dispersas",
+      "texto": "Na Praça Monastiraki, a pequena igreja bizantina divide a cena com a antiga mesquita e a estação de metrô. Acima dos telhados, a Acrópole ajuda a orientar o passeio pelas ruelas do mercado de pulgas.",
+      "dica": "Vá no domingo de manhã para explorar as bancas de antiguidades."
+    },
+    {
+      "id": "elafonisi",
+      "pais": "grecia",
+      "cidade": "Kíssamos",
+      "nome": "Praia de Elafonisi",
+      "coord": [
+        35.27,
+        23.541
+      ],
+      "tipo": "praia",
+      "perfil": "kelly",
+      "resumo": "Caminhe pela lagoa rasa e procure os tons rosados na areia.",
+      "curiosidades": [
+        "Fica em Creta",
+        "Há uma ilhota",
+        "Tem dunas",
+        "A cor vem de fragmentos de conchas"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 0,
+      "landmark3d": null,
+      "vegetacao": "vegetação de dunas",
+      "texto": "Em Elafonisi, uma faixa de areia clara separa a lagoa rasa do mar aberto de Creta. Na linha da água, pequenos fragmentos de conchas dão a alguns trechos um tom rosado.",
+      "dica": "Leve água e proteção solar para as áreas sem sombra."
+    },
+    {
+      "id": "ponte_carlos",
+      "pais": "republica_tcheca",
+      "cidade": "Praga",
+      "nome": "Ponte Carlos",
+      "coord": [
+        50.0865,
+        14.4114
+      ],
+      "tipo": "medieval",
+      "perfil": "ambos",
+      "resumo": "Atravesse antes das multidões para ver as esculturas em silhueta.",
+      "curiosidades": [
+        "Cruza o Moldava",
+        "Começou em 1357",
+        "É de pedra",
+        "Liga dois bairros históricos"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 0,
+      "landmark3d": null,
+      "vegetacao": "tílias ribeirinhas",
+      "texto": "Entre duas fileiras de estátuas, a Ponte Carlos liga a Cidade Velha a Malá Strana. Caminhe em direção ao castelo de Praga e pare junto à mureta para observar os barcos no Moldava.",
+      "dica": "Atravesse logo ao amanhecer para aproveitar o silêncio da ponte."
+    },
+    {
+      "id": "venceslau",
+      "pais": "republica_tcheca",
+      "cidade": "Praga",
+      "nome": "Praça Venceslau",
+      "coord": [
+        50.081,
+        14.426
+      ],
+      "tipo": "cidade",
+      "perfil": "richard",
+      "resumo": "Siga as lojas do bulevar até o Museu Nacional.",
+      "curiosidades": [
+        "Fica na Cidade Nova",
+        "Já foi mercado de cavalos",
+        "Tem estátua equestre",
+        "Foi palco de manifestações"
+      ],
+      "melhor_estacao": "verao",
+      "custo_aprox_eur": 0,
+      "landmark3d": null,
+      "vegetacao": "alamedas urbanas",
+      "texto": "A Praça Venceslau se estende como uma avenida em subida até o Museu Nacional. No caminho, entre na passagem do Palácio Lucerna para encontrar a escultura de um cavaleiro montado num cavalo de cabeça para baixo.",
+      "dica": "Comece no metrô Můstek e termine na estação Muzeum."
+    },
+    {
+      "id": "tyn",
+      "pais": "republica_tcheca",
+      "cidade": "Praga",
+      "nome": "Igreja de Týn",
+      "coord": [
+        50.0875,
+        14.4227
+      ],
+      "tipo": "gótico",
+      "perfil": "kelly",
+      "resumo": "Faça a foto das agulhas góticas por trás das fachadas da praça.",
+      "curiosidades": [
+        "Tem duas torres",
+        "Fica na Cidade Velha",
+        "Guarda o túmulo de Tycho Brahe",
+        "Há altares barrocos"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 0,
+      "landmark3d": null,
+      "vegetacao": "praça de pedra",
+      "texto": "Na Praça da Cidade Velha, as duas torres góticas de Týn despontam atrás de uma fileira de casas. Observe as pequenas agulhas ao redor de cada torre e compare a largura das duas.",
+      "dica": "Procure a passagem para a igreja sob as arcadas em frente à fachada."
+    },
+    {
+      "id": "correntes",
+      "pais": "hungria",
+      "cidade": "Budapeste",
+      "nome": "Ponte das Correntes",
+      "coord": [
+        47.4989,
+        19.0437
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Cruze de Peste para Buda no fim da tarde.",
+      "curiosidades": [
+        "Cruza o Danúbio",
+        "Inaugurada em 1849",
+        "Tem leões de pedra",
+        "É suspensa"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 0,
+      "landmark3d": null,
+      "vegetacao": "árvores da orla",
+      "texto": "Leões de pedra guardam as entradas da Ponte das Correntes, entre Peste e Buda. Siga pela passarela lateral junto às grandes correntes de ferro para ver o Palácio de Buda acima do Danúbio.",
+      "dica": "Atravesse a pé de Peste para Buda para ter o palácio à frente."
+    },
+    {
+      "id": "central_budapeste",
+      "pais": "hungria",
+      "cidade": "Budapeste",
+      "nome": "Grande Mercado Central",
+      "coord": [
+        47.4871,
+        19.0585
+      ],
+      "tipo": "mercado",
+      "perfil": "richard",
+      "resumo": "Compare as embalagens de páprica e prove um lanche húngaro.",
+      "curiosidades": [
+        "Abriu em 1897",
+        "Tem telhas coloridas",
+        "Fica em Peste",
+        "Perto da Ponte da Liberdade"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 9,
+      "landmark3d": null,
+      "vegetacao": "canteiros urbanos",
+      "texto": "Sob o telhado de telhas coloridas do Grande Mercado Central, as bancas exibem salames, pimentões e pacotes de páprica. Suba à galeria para ver a sequência de arcos de ferro sobre o salão.",
+      "dica": "Leve uma sacola e procure a indicação édes para comprar páprica doce."
+    },
+    {
+      "id": "pescadores",
+      "pais": "hungria",
+      "cidade": "Budapeste",
+      "nome": "Bastião dos Pescadores",
+      "coord": [
+        47.5022,
+        19.0348
+      ],
+      "tipo": "mirante",
+      "perfil": "kelly",
+      "resumo": "Use os arcos como moldura para o Parlamento do outro lado do rio.",
+      "curiosidades": [
+        "Tem sete torres",
+        "É neorromânico",
+        "Fica em Buda",
+        "Vizinho da Igreja de Matias"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 6,
+      "landmark3d": null,
+      "vegetacao": "jardins em terraços",
+      "texto": "As sete torres de pedra clara do Bastião dos Pescadores acompanham a encosta de Buda. Pelos arcos da varanda, a cúpula do Parlamento aparece do outro lado do Danúbio, entre os telhados de Peste.",
+      "dica": "Vá cedo para fotografar o Parlamento entre os arcos."
+    },
+    {
+      "id": "diocleciano",
+      "pais": "croacia",
+      "cidade": "Split",
+      "nome": "Peristilo de Diocleciano",
+      "coord": [
+        43.508,
+        16.4402
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Atravesse o pátio romano que ainda funciona como praça.",
+      "curiosidades": [
+        "Era parte do palácio",
+        "Tem colunas",
+        "Há uma esfinge egípcia",
+        "Fica junto à catedral"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 0,
+      "landmark3d": null,
+      "vegetacao": "pedra e palmeiras próximas",
+      "texto": "No coração do palácio romano de Split, degraus de pedra cercam o pátio de colunas do Peristilo. Procure a esfinge egípcia junto à catedral e atravesse o vestíbulo para ver o céu pela abertura da cúpula.",
+      "dica": "Passe cedo, antes que os grupos ocupem as escadarias."
+    },
+    {
+      "id": "dolac",
+      "pais": "croacia",
+      "cidade": "Zagreb",
+      "nome": "Mercado Dolac",
+      "coord": [
+        45.8141,
+        15.977
+      ],
+      "tipo": "mercado",
+      "perfil": "richard",
+      "resumo": "Comece a manhã entre produtores e barracas de frutas.",
+      "curiosidades": [
+        "Guarda-sóis vermelhos",
+        "Tem área coberta",
+        "Há bancas externas",
+        "Fica perto da catedral"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 6,
+      "landmark3d": null,
+      "vegetacao": "flores de mercado",
+      "texto": "Logo acima da praça principal de Zagreb, os guarda-sóis vermelhos do Dolac cobrem bancas de frutas e hortaliças. Desça ao mercado coberto para conhecer os queijos frescos da região.",
+      "dica": "Suba a escadaria a partir da praça Ban Jelačić pela manhã."
+    },
+    {
+      "id": "plitvice",
+      "pais": "croacia",
+      "cidade": "Plitvička Jezera",
+      "nome": "Grande Cachoeira de Plitvice",
+      "coord": [
+        44.9023,
+        15.6071
+      ],
+      "tipo": "natureza",
+      "perfil": "kelly",
+      "resumo": "Reserve o parque e siga as passarelas até a vista da queda.",
+      "curiosidades": [
+        "Chama-se Veliki Slap",
+        "Recebe o riacho Plitvica",
+        "Há barreiras de tufo",
+        "O parque é patrimônio mundial"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 40,
+      "landmark3d": null,
+      "vegetacao": "faias e abetos",
+      "texto": "Nos Lagos Inferiores de Plitvice, as passarelas de madeira acompanham a água transparente entre paredões de calcário. Do mirante próximo à entrada 1, vê-se a Grande Cachoeira despencar pela face da rocha.",
+      "dica": "Confira quais passarelas estão abertas antes de escolher o circuito."
+    },
+    {
+      "id": "wawel",
+      "pais": "polonia",
+      "cidade": "Cracóvia",
+      "nome": "Colina de Wawel",
+      "coord": [
+        50.054,
+        19.9354
+      ],
+      "tipo": "castelo",
+      "perfil": "ambos",
+      "resumo": "Explore os espaços externos da colina acima do rio.",
+      "curiosidades": [
+        "Abriga um castelo",
+        "Tem uma catedral",
+        "Fica junto ao Vístula",
+        "É ligada à lenda do dragão"
+      ],
+      "melhor_estacao": "verao",
+      "custo_aprox_eur": 0,
+      "landmark3d": null,
+      "vegetacao": "jardins e gramados",
+      "texto": "Às margens do Vístula, a subida de Wawel leva ao castelo real e à catedral de cúpulas variadas. Entre no pátio do castelo para admirar os três andares de galerias em torno do espaço central.",
+      "dica": "Escolha as exposições antes de reservar, pois os ingressos variam por área."
+    },
+    {
+      "id": "hala_koszyki",
+      "pais": "polonia",
+      "cidade": "Varsóvia",
+      "nome": "Hala Koszyki",
+      "coord": [
+        52.222,
+        21.011
+      ],
+      "tipo": "gastronomia",
+      "perfil": "richard",
+      "resumo": "Observe como um mercado histórico virou ponto de encontro depois do expediente.",
+      "curiosidades": [
+        "Estrutura metálica",
+        "Tem restaurantes",
+        "Foi revitalizado",
+        "Reabriu em 2016"
+      ],
+      "melhor_estacao": "verao",
+      "custo_aprox_eur": 12,
+      "landmark3d": null,
+      "vegetacao": "vasos e canteiros",
+      "texto": "Na Hala Koszyki, a estrutura de aço do antigo mercado de Varsóvia fica à vista sobre as mesas. Percorra os balcões de comida e escolha um lugar no salão para observar os detalhes de tijolo e metal.",
+      "dica": "Vá antes do meio-dia para escolher uma mesa com calma."
+    },
+    {
+      "id": "sukiennice",
+      "pais": "polonia",
+      "cidade": "Cracóvia",
+      "nome": "Mercado dos Tecidos",
+      "coord": [
+        50.0616,
+        19.9373
+      ],
+      "tipo": "medieval",
+      "perfil": "kelly",
+      "resumo": "Percorra as arcadas e escolha um detalhe renascentista para o passaporte de lugares.",
+      "curiosidades": [
+        "Fica na praça central",
+        "Comercializava tecidos",
+        "Tem uma galeria de arte",
+        "Há um museu subterrâneo na praça"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 0,
+      "landmark3d": null,
+      "vegetacao": "floreiras urbanas",
+      "texto": "No centro da praça principal de Cracóvia, as arcadas do Mercado dos Tecidos abrigam um corredor de pequenas lojas. Entre peças de madeira e joias de âmbar, olhe para o alto para ver os brasões das cidades polonesas.",
+      "dica": "Passe pelas arcadas externas para ver os dois lados da praça."
+    }
+  ]
+}

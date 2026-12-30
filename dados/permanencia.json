@@ -1,0 +1,126 @@
+{
+  "regra_schengen": "Até 90 dias de visita no conjunto Schengen em qualquer janela móvel de 180. Contar entrada e saída, inclusive visitas anteriores. Trocar de país ou alternar passaportes BR e MX não reinicia nem dobra o prazo. Croácia integra Schengen desde 01/01/2023. Reino Unido fica fora.",
+  "resumo": "Nenhuma cidadania europeia confirmada. Avaliar cada viajante separadamente. Com título português válido, os dias de residência cobertos em Portugal ficam fora da conta de visitas aos demais Estados Schengen. Conferir validade, reentrada e limites de ausência. Para trabalhar, inclusive remotamente, verificar autorização, contrato, tributos e previdência em cada destino.",
+  "fontes": [
+    "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/short-stay-calculator_en",
+    "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/already-eu_en",
+    "https://www.consilium.europa.eu/en/press/press-releases/2022/12/08/schengen-area-council-decides-to-lift-border-controls-with-croatia/",
+    "https://aima.gov.pt/en/trabalhar/autorizacao-de-residencia-para-o-exercicio-de-atividade-profissional-prestada-de-forma-remota-com-visto-de-residencia-para-o-exe"
+  ],
+  "escala": "1 indica menor dificuldade e 5 indica maior dificuldade no cenário atual.",
+  "estrategias": [
+    {
+      "titulo": "Portugal • Nômade digital (D8)",
+      "como": "Solicitar visto de residência com trabalho remoto para fora de Portugal e depois requerer o título na AIMA.",
+      "requisitos": [
+        "Vínculo ou prestação de serviços comprovada",
+        "Média mensal dos últimos três meses de pelo menos quatro remunerações mínimas mensais garantidas de Portugal",
+        "Residência fiscal, alojamento e documentação consular"
+      ],
+      "prazo": "Título inicial de dois anos, renovável sob condições",
+      "dificuldade": 4,
+      "para": "richard",
+      "fonte": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/2007-116373592-201741490",
+      "observacao": "Sem renda remota comprovada, a meta salarial futura não basta. Antes de reservar, revalidar em fonte oficial."
+    },
+    {
+      "titulo": "Espanha • Teletrabalho internacional",
+      "como": "Escolher a Espanha como base alternativa se o contrato estrangeiro permitir trabalhar de lá.",
+      "requisitos": [
+        "Empresa ativa há pelo menos um ano",
+        "Vínculo prévio de três meses ou mais",
+        "Qualificação aceita ou três anos de experiência pertinente",
+        "Recursos de 200% do salário mínimo espanhol para o titular e cobertura previdenciária adequada"
+      ],
+      "prazo": "Visto de até um ano, limitado pelo vínculo",
+      "dificuldade": 4,
+      "para": "richard",
+      "fonte": "https://www.inclusion.gob.es/documents/d/unidadgrandesempresas/nomadas-digitales-faqs-espanol#page=5",
+      "observacao": "Verificar cálculo anual e documentos de seguridade social. Antes de reservar, revalidar em fonte oficial."
+    },
+    {
+      "titulo": "Portugal • Rendimentos próprios (D7)",
+      "como": "Demonstrar recursos recorrentes de aposentadoria, aluguéis ou outros rendimentos aceitos.",
+      "requisitos": [
+        "Origem e regularidade comprovadas",
+        "Meios mínimos vigentes",
+        "Moradia e cobertura de saúde"
+      ],
+      "prazo": "Para 6 a 12 meses, concluir a etapa de residência",
+      "dificuldade": 5,
+      "para": "ambos",
+      "fonte": "https://www.gov.pt/servicos/pedir-um-visto-de-residencia-para-fixacao-de-residencia-de-reformados-religiosos-e-pessoas-que-vivem-de-rendimentos-proprios",
+      "observacao": "Não há renda passiva confirmada para nenhum dos dois. Antes de reservar, revalidar em fonte oficial."
+    },
+    {
+      "titulo": "Portugal • Procura de trabalho qualificado",
+      "como": "Consultar o consulado sobre regulamentação e abertura efetiva antes de planejar a busca presencial.",
+      "requisitos": [
+        "Competências técnicas especializadas elegíveis",
+        "Recursos e documentação exigidos",
+        "Atividade altamente qualificada compatível"
+      ],
+      "prazo": "120 dias com possível prorrogação de 60, uma entrada",
+      "dificuldade": 5,
+      "para": "richard",
+      "fonte": "https://diariodarepublica.pt/dr/detalhe/lei/61-2025-941547426",
+      "observacao": "A Lei 61/2025 restringiu a via. Não contar com ela para cafés ou como residência anual. Confirmar enquadramento de automação. Antes de reservar, revalidar em fonte oficial."
+    },
+    {
+      "titulo": "Espanha • Estudo de idioma",
+      "como": "Escolher curso presencial elegível em escola oficial ou centro acreditado pelo Instituto Cervantes.",
+      "requisitos": [
+        "Matrícula e pagamento exigido",
+        "Seguro e recursos independentes",
+        "Frequência e carga horária aceitas"
+      ],
+      "prazo": "Conforme autorização e curso de 6 a 12 meses",
+      "dificuldade": 3,
+      "para": "kelly",
+      "fonte": "https://exteriores.gob.es/Consulados/SAOPAULO/es/ServiciosConsulares/Documents/Requisitos%20Visados%20estudios.pdf#page=1",
+      "observacao": "Conciliar com Direito e confirmar permissão de trabalho antes de aceitar vaga. Antes de reservar, revalidar em fonte oficial."
+    },
+    {
+      "titulo": "Portugal • Contratação local com apoio do empregador",
+      "como": "Buscar contrato ou promessa formal antes da viagem, pedir visto de trabalho subordinado e concluir a residência.",
+      "requisitos": [
+        "Oferta documentada",
+        "Meios de subsistência e alojamento",
+        "Antecedentes, seguro e comprovantes consulares"
+      ],
+      "prazo": "Planejar 6 a 12 meses conforme contrato e título",
+      "dificuldade": 3,
+      "para": "ambos",
+      "fonte": "https://www.gov.pt/servicos/pedir-um-visto-de-residencia-para-trabalho-dependente",
+      "observacao": "Começar apenas com habilitação legal. Negociar folgas para viajar. Antes de reservar, revalidar em fonte oficial."
+    },
+    {
+      "titulo": "Visita • Schengen e Reino Unido",
+      "como": "Sem dias prévios, simular 60 dias em Portugal, 25 na Espanha e 95 no Reino Unido. Contar o dia de saída de Schengen e iniciar os 95 no dia seguinte.",
+      "requisitos": [
+        "Admissão britânica e ETA ou visto conforme passaporte",
+        "Turismo genuíno, hospedagem, recursos e saída",
+        "Conferir ETIAS e EES na data"
+      ],
+      "prazo": "180 dias ilustrativos, visita britânica geralmente de até seis meses",
+      "dificuldade": 4,
+      "para": "ambos",
+      "fonte": "https://www.gov.uk/standard-visitor",
+      "observacao": "Sair não zera a janela. Sem emprego local de visitante. Não financiar o roteiro com trabalho remoto presumido. Custo britânico elevado. Antes de reservar, revalidar em fonte oficial."
+    },
+    {
+      "titulo": "Espanha • Nacionalidade por residência",
+      "como": "Estudar pedido futuro para nacional de origem de país ibero-americano, como Brasil ou México.",
+      "requisitos": [
+        "Comprovar nacionalidade de origem",
+        "Residência legal, contínua e imediatamente anterior na Espanha",
+        "Boa conduta e integração"
+      ],
+      "prazo": "Dois anos de residência elegível para solicitar, sem garantia de concessão",
+      "dificuldade": 5,
+      "para": "ambos",
+      "fonte": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a22",
+      "observacao": "Turismo, estadia estudantil comum e residência portuguesa não contam. Avaliar ausências. Antes de reservar, revalidar em fonte oficial."
+    }
+  ]
+}

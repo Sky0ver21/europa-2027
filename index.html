@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Europa 2027 — Diário de Viagem · Richard & Kelly</title>
+<meta name="description" content="Plano épico da viagem à Europa em 2027 — roteiro, trabalho, permanência legal, finanças e passeios." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Special+Elite&family=Oswald:wght@400;500;600;700&family=Albert+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" />
+<link rel="stylesheet" href="css/scrapbook.css" />
+</head>
+<body data-view="geral" data-pais="portugal">
+
+<!-- ===== GRÃO DE PAPEL / TEXTURA GLOBAL ===== -->
+<div class="grao" aria-hidden="true"></div>
+
+<!-- ===== BARRA SUPERIOR (lombada do diário) ===== -->
+<header class="lombada">
+  <div class="lombada-in">
+    <a class="marca" href="#capa">
+      <span class="marca-selo">✈</span>
+      <span class="marca-txt">EUROPA <b>2027</b></span>
+    </a>
+
+    <nav class="abas" aria-label="Visões">
+      <button class="aba" data-setview="geral">Visão geral</button>
+    </nav>
+
+    <nav class="menu" aria-label="Seções">
+      <a href="#mapa">Mapa</a>
+      <a href="#paises">Países</a>
+      <a href="#passeios">Passeios</a>
+      <a href="#permanencia">Ficar + tempo</a>
+      <button id="btn-pdf" class="btn-pdf" title="Salvar em PDF">PDF</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ===== CAPA DO DIÁRIO ===== -->
+<section id="capa" class="capa">
+  <div class="capa-papel">
+    <span class="tape tape-a"></span>
+    <span class="tape tape-b"></span>
+
+    <p class="capa-kicker">Diário de viagem · rascunho vivo</p>
+    <h1 class="capa-titulo">
+      Uma temporada na <span class="rabisco">Europa</span>
+    </h1>
+    <p class="capa-sub" id="capa-sub">
+      Março a setembro de 2027. Chegar, circular, trabalhar e ver o que a vida oferece —
+      um país de cada vez.
+    </p>
+
+    <div class="capa-selos">
+      <span class="stamp stamp-aprovado">EMBARQUE · MAR/2027</span>
+      <span class="stamp stamp-azul">6 MESES → 1 ANO</span>
+      <span class="stamp stamp-verde">BASE: PORTUGAL</span>
+    </div>
+
+    <div class="capa-viajantes" id="capa-viajantes">
+      <div class="tag tag-r"><span class="furo"></span>Richard</div>
+      <div class="tag tag-k"><span class="furo"></span>Kelly</div>
+    </div>
+
+    <a href="#mapa" class="capa-scroll">abrir o mapa ↓</a>
+  </div>
+</section>
+
+<!-- ===== MAPA ===== -->
+<section id="mapa" class="secao secao-mapa">
+  <div class="secao-cab">
+    <span class="secao-num">01</span>
+    <h2 class="secao-titulo">O mapa da aventura</h2>
+    <p class="secao-nota handnote">clique num país pra abrir a página dele →</p>
+  </div>
+
+  <div class="mapa-moldura">
+    <span class="tape tape-c"></span>
+    <span class="tape tape-d"></span>
+    <div id="leaflet" class="leaflet-box" aria-label="Mapa da Europa"></div>
+    <p class="mapa-legenda handnote">foto de satélite · colada aqui do Google Earth</p>
+  </div>
+
+  <div id="mapa-chips" class="mapa-chips"></div>
+</section>
+
+<!-- ===== PAÍSES ===== -->
+<section id="paises" class="secao">
+  <div class="secao-cab">
+    <span class="secao-num">02</span>
+    <h2 class="secao-titulo">Carimbos de passaporte</h2>
+    <p class="secao-nota handnote">os países pra onde a gente pode ir</p>
+  </div>
+  <div id="paises-grid" class="paises-grid"></div>
+</section>
+
+<!-- ===== PASSEIOS ===== -->
+<section id="passeios" class="secao">
+  <div class="secao-cab">
+    <span class="secao-num">03</span>
+    <h2 class="secao-titulo">Panfleto de passeios</h2>
+    <p class="secao-nota handnote">abra a dobra de um país → veja os passeios → clique num passeio pra voar até o local real</p>
+  </div>
+  <div id="panfleto" class="panfleto"></div>
+</section>
+
+
+
+<!-- ===== PERMANÊNCIA ===== -->
+<section id="permanencia" class="secao">
+  <div class="secao-cab">
+    <span class="secao-num">05</span>
+    <h2 class="secao-titulo">Como ficar mais tempo</h2>
+    <p class="secao-nota handnote">6 meses → até 1 ano, na legalidade</p>
+  </div>
+  <div id="permanencia-grid" class="permanencia-grid"></div>
+</section>
+
+
+
+</main>
+
+<footer class="rodape">
+  <p class="handnote">feito à mão para Richard &amp; Kelly · versão rascunho · dez/2026</p>
+  <p class="rodape-aviso">Valores e regras são estimativas — revalidar em fontes oficiais antes de decidir.</p>
+</footer>
+
+<!-- ===== MODAL DO PASSEIO (mapa→zoom→3D) ===== -->
+<div id="modal" class="modal" aria-hidden="true">
+  <div class="modal-papel">
+    <button id="modal-fechar" class="modal-fechar" aria-label="Fechar">✕</button>
+    <div class="modal-palco">
+      <div id="modal-mini" class="modal-mini"></div>
+      <div id="modal-3d" class="modal-3d"></div>
+      <div class="modal-estacoes">
+        <button class="est est-on" data-est="primavera">Primavera</button>
+        <button class="est" data-est="verao">Verão</button>
+        <button class="est" data-est="outono">Outono</button>
+      </div>
+    </div>
+    <div class="modal-info">
+      <h3 id="modal-nome">—</h3>
+      <p id="modal-local" class="handnote">—</p>
+      <ul id="modal-curiosidades"></ul>
+      <p class="modal-dica3d">🛰️ cena 3D real — arraste pra girar, role pra aproximar · troque a estação acima</p>
+    </div>
+  </div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+<script src="js/seed.js"></script>
+<script src="js/monumentos3d.js"></script>
+<script src="js/mundo3d.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

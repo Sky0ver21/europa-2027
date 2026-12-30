@@ -1,0 +1,44 @@
+{
+  "estacoes": [
+    {
+      "id": "primavera",
+      "nome": "Primavera (mar–mai)",
+      "clima": "Março pode ser chuvoso no norte português. Em abril e maio, dias mais longos favorecem caminhadas. Leve camadas.",
+      "melhores_paises": [
+        "portugal",
+        "espanha",
+        "grecia",
+        "croacia"
+      ],
+      "dica_richard": "Teste uma manhã de trabalho autorizado em Braga. Na folga em Lisboa, compare as vitrines da LX Factory com as lojas de rua.",
+      "dica_kelly": "Abra o passaporte de lugares com uma foto de Belém e um ingresso da Regaleira. Em Sintra, leve calçado aderente para as escadas úmidas."
+    },
+    {
+      "id": "verao",
+      "nome": "Verão (jun–ago)",
+      "clima": "Calor intenso e preços de alta temporada no Mediterrâneo. No norte, dias longos e possibilidade de chuva.",
+      "melhores_paises": [
+        "alemanha",
+        "paises_baixos",
+        "reino_unido",
+        "polonia"
+      ],
+      "dica_richard": "Se trocar um trecho por Berlim, siga a East Side Gallery no começo do dia e deixe a tarde para um encontro de tecnologia.",
+      "dica_kelly": "Na opção econômica, combine a ponte Magere Brug ao entardecer com um piquenique. Para castelos, cote o transporte até Schwangau antes do ingresso."
+    },
+    {
+      "id": "outono",
+      "nome": "Outono (set–nov)",
+      "clima": "O roteiro aproveita setembro. Ainda pode fazer calor no sul, enquanto o centro da Europa começa a esfriar à noite.",
+      "melhores_paises": [
+        "italia",
+        "espanha",
+        "grecia",
+        "hungria"
+      ],
+      "dica_richard": "No trecho italiano, compre fruta no Campo de’ Fiori e anote três expressões novas por manhã.",
+      "dica_kelly": "Escolha entre o pôr do sol na Ponte Vecchio e uma extensão de praia em Creta, se couber nos dias e no orçamento."
+    }
+  ],
+  "nota": "Estações meteorológicas. Destinos alternativos substituem trechos do plano. Recalcular dias e gastos a cada troca."
+}

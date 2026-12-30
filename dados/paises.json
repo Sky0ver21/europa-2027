@@ -1,0 +1,855 @@
+{
+  "cambio_eur_brl": 6.5,
+  "paises": [
+    {
+      "id": "portugal",
+      "nome": "Portugal",
+      "bandeira": "🇵🇹",
+      "capital": "Lisboa",
+      "coord": [
+        39.5,
+        -8
+      ],
+      "schengen": true,
+      "facilidade_entrada": 5,
+      "facilidade_ficar": 4,
+      "idioma": "Português",
+      "idioma_facil": true,
+      "custo_mes_eur": {
+        "baixo": 900,
+        "medio": 1200,
+        "alto": 1750
+      },
+      "melhor_estacao": "Primavera e início do outono",
+      "tema": {
+        "primaria": "#1b4332",
+        "secundaria": "#b42632",
+        "accent": "#ffd660",
+        "gradiente": [
+          "#081c15",
+          "#1b4332"
+        ]
+      },
+      "cidades": [
+        {
+          "nome": "Lisboa",
+          "coord": [
+            38.722,
+            -9.139
+          ],
+          "custo_mes_eur": 1500
+        },
+        {
+          "nome": "Porto",
+          "coord": [
+            41.15,
+            -8.61
+          ],
+          "custo_mes_eur": 1250
+        },
+        {
+          "nome": "Braga",
+          "coord": [
+            41.55,
+            -8.42
+          ],
+          "custo_mes_eur": 1050
+        }
+      ],
+      "trabalho": {
+        "local": [
+          "Cafés e hotéis",
+          "Central de atendimento PT/EN/ES",
+          "Indústria no Minho"
+        ],
+        "remoto": [
+          "Growth e mídia paga",
+          "Customer success PT/EN/ES",
+          "Automação de atendimento",
+          "Suporte remoto para central de atendimento pt/en/es"
+        ],
+        "facilidade_emprego": 4,
+        "salario_local_mes_eur": {
+          "min": 1150,
+          "max": 1750
+        }
+      },
+      "porque_base": "Braga combina aluguel potencialmente menor, português e acesso ao Porto. A comunidade brasileira ajuda na adaptação.",
+      "destaque": "Uma base no Minho e o Douro a uma viagem de trem."
+    },
+    {
+      "id": "espanha",
+      "nome": "Espanha",
+      "bandeira": "🇪🇸",
+      "capital": "Madri",
+      "coord": [
+        40.4,
+        -3.7
+      ],
+      "schengen": true,
+      "facilidade_entrada": 4,
+      "facilidade_ficar": 4,
+      "idioma": "Espanhol",
+      "idioma_facil": true,
+      "custo_mes_eur": {
+        "baixo": 1000,
+        "medio": 1350,
+        "alto": 1950
+      },
+      "melhor_estacao": "Primavera e início do outono",
+      "tema": {
+        "primaria": "#aa151b",
+        "secundaria": "#84202a",
+        "accent": "#ffc400",
+        "gradiente": [
+          "#370608",
+          "#aa151b"
+        ]
+      },
+      "cidades": [
+        {
+          "nome": "Madri",
+          "coord": [
+            40.417,
+            -3.704
+          ],
+          "custo_mes_eur": 1600
+        },
+        {
+          "nome": "Valência",
+          "coord": [
+            39.47,
+            -0.376
+          ],
+          "custo_mes_eur": 1300
+        },
+        {
+          "nome": "Barcelona",
+          "coord": [
+            41.387,
+            2.17
+          ],
+          "custo_mes_eur": 1700
+        }
+      ],
+      "trabalho": {
+        "local": [
+          "Vendas em espanhol",
+          "Recepção hoteleira",
+          "Suporte ao cliente"
+        ],
+        "remoto": [
+          "Growth e mídia paga",
+          "Customer success PT/EN/ES",
+          "Automação de atendimento",
+          "Suporte remoto para recepção hoteleira"
+        ],
+        "facilidade_emprego": 4,
+        "salario_local_mes_eur": {
+          "min": 1500,
+          "max": 2150
+        }
+      },
+      "porque_base": "Valência aproveita o espanhol de Richard e tende a custar menos que Madri.",
+      "destaque": "Do mercado à praia no mesmo dia."
+    },
+    {
+      "id": "italia",
+      "nome": "Itália",
+      "bandeira": "🇮🇹",
+      "capital": "Roma",
+      "coord": [
+        42.8,
+        12.5
+      ],
+      "schengen": true,
+      "facilidade_entrada": 4,
+      "facilidade_ficar": 3,
+      "idioma": "Italiano",
+      "idioma_facil": false,
+      "custo_mes_eur": {
+        "baixo": 1050,
+        "medio": 1450,
+        "alto": 2100
+      },
+      "melhor_estacao": "Primavera e início do outono",
+      "tema": {
+        "primaria": "#008c52",
+        "secundaria": "#ce2b37",
+        "accent": "#ffe6b0",
+        "gradiente": [
+          "#052c22",
+          "#008c52"
+        ]
+      },
+      "cidades": [
+        {
+          "nome": "Roma",
+          "coord": [
+            41.903,
+            12.496
+          ],
+          "custo_mes_eur": 1600
+        },
+        {
+          "nome": "Bolonha",
+          "coord": [
+            44.494,
+            11.343
+          ],
+          "custo_mes_eur": 1450
+        },
+        {
+          "nome": "Turim",
+          "coord": [
+            45.07,
+            7.687
+          ],
+          "custo_mes_eur": 1250
+        }
+      ],
+      "trabalho": {
+        "local": [
+          "Cafeterias",
+          "Hotelaria",
+          "Produção industrial"
+        ],
+        "remoto": [
+          "Growth e mídia paga",
+          "Customer success PT/EN/ES",
+          "Automação de atendimento",
+          "Suporte remoto para hotelaria"
+        ],
+        "facilidade_emprego": 3,
+        "salario_local_mes_eur": {
+          "min": 1350,
+          "max": 2100
+        }
+      },
+      "porque_base": "Turim favorece a prática diária de italiano com orçamento menor que Roma.",
+      "destaque": "Aprender italiano no balcão de um café."
+    },
+    {
+      "id": "franca",
+      "nome": "França",
+      "bandeira": "🇫🇷",
+      "capital": "Paris",
+      "coord": [
+        46.6,
+        2.5
+      ],
+      "schengen": true,
+      "facilidade_entrada": 4,
+      "facilidade_ficar": 3,
+      "idioma": "Francês",
+      "idioma_facil": false,
+      "custo_mes_eur": {
+        "baixo": 1200,
+        "medio": 1650,
+        "alto": 2400
+      },
+      "melhor_estacao": "Primavera e início do outono",
+      "tema": {
+        "primaria": "#163792",
+        "secundaria": "#e53849",
+        "accent": "#fff1ce",
+        "gradiente": [
+          "#061536",
+          "#163792"
+        ]
+      },
+      "cidades": [
+        {
+          "nome": "Paris",
+          "coord": [
+            48.857,
+            2.352
+          ],
+          "custo_mes_eur": 2200
+        },
+        {
+          "nome": "Lyon",
+          "coord": [
+            45.764,
+            4.836
+          ],
+          "custo_mes_eur": 1550
+        }
+      ],
+      "trabalho": {
+        "local": [
+          "Padarias",
+          "Hotéis",
+          "Atendimento em francês"
+        ],
+        "remoto": [
+          "Growth e mídia paga",
+          "Customer success PT/EN/ES",
+          "Automação de atendimento",
+          "Suporte remoto para hotéis"
+        ],
+        "facilidade_emprego": 3,
+        "salario_local_mes_eur": {
+          "min": 1950,
+          "max": 2600
+        }
+      },
+      "porque_base": "Lyon equilibra gastronomia e custo. O francês pesa no atendimento.",
+      "destaque": "Entre os cafés de bairro e as margens do Sena."
+    },
+    {
+      "id": "alemanha",
+      "nome": "Alemanha",
+      "bandeira": "🇩🇪",
+      "capital": "Berlim",
+      "coord": [
+        51.16,
+        10.45
+      ],
+      "schengen": true,
+      "facilidade_entrada": 4,
+      "facilidade_ficar": 3,
+      "idioma": "Alemão",
+      "idioma_facil": false,
+      "custo_mes_eur": {
+        "baixo": 1200,
+        "medio": 1600,
+        "alto": 2200
+      },
+      "melhor_estacao": "Fim da primavera e verão",
+      "tema": {
+        "primaria": "#363636",
+        "secundaria": "#b62424",
+        "accent": "#ffce00",
+        "gradiente": [
+          "#111111",
+          "#363636"
+        ]
+      },
+      "cidades": [
+        {
+          "nome": "Berlim",
+          "coord": [
+            52.52,
+            13.405
+          ],
+          "custo_mes_eur": 1750
+        },
+        {
+          "nome": "Leipzig",
+          "coord": [
+            51.34,
+            12.375
+          ],
+          "custo_mes_eur": 1300
+        }
+      ],
+      "trabalho": {
+        "local": [
+          "Logística",
+          "Indústria",
+          "Suporte internacional"
+        ],
+        "remoto": [
+          "Growth e mídia paga",
+          "Customer success PT/EN/ES",
+          "Automação de atendimento",
+          "Suporte remoto para indústria"
+        ],
+        "facilidade_emprego": 4,
+        "salario_local_mes_eur": {
+          "min": 2550,
+          "max": 3300
+        }
+      },
+      "porque_base": "Leipzig reduz a pressão do aluguel. Berlim concentra equipes internacionais.",
+      "destaque": "Arte de rua e tecnologia em antigas zonas industriais."
+    },
+    {
+      "id": "paises_baixos",
+      "nome": "Países Baixos",
+      "bandeira": "🇳🇱",
+      "capital": "Amsterdã",
+      "coord": [
+        52.2,
+        5.3
+      ],
+      "schengen": true,
+      "facilidade_entrada": 4,
+      "facilidade_ficar": 2,
+      "idioma": "Neerlandês",
+      "idioma_facil": false,
+      "custo_mes_eur": {
+        "baixo": 1550,
+        "medio": 2050,
+        "alto": 2750
+      },
+      "melhor_estacao": "Fim da primavera e verão",
+      "tema": {
+        "primaria": "#21468b",
+        "secundaria": "#ae1c28",
+        "accent": "#ff9326",
+        "gradiente": [
+          "#081936",
+          "#21468b"
+        ]
+      },
+      "cidades": [
+        {
+          "nome": "Amsterdã",
+          "coord": [
+            52.37,
+            4.895
+          ],
+          "custo_mes_eur": 2400
+        },
+        {
+          "nome": "Roterdã",
+          "coord": [
+            51.924,
+            4.478
+          ],
+          "custo_mes_eur": 1850
+        }
+      ],
+      "trabalho": {
+        "local": [
+          "Logística portuária",
+          "Hotelaria",
+          "Suporte em inglês"
+        ],
+        "remoto": [
+          "Growth e mídia paga",
+          "Customer success PT/EN/ES",
+          "Automação de atendimento",
+          "Suporte remoto para hotelaria"
+        ],
+        "facilidade_emprego": 3,
+        "salario_local_mes_eur": {
+          "min": 2550,
+          "max": 3350
+        }
+      },
+      "porque_base": "Roterdã atrai pela logística, mas exige moradia confirmada antes de mudar.",
+      "destaque": "Arquitetura experimental entre canais e moinhos."
+    },
+    {
+      "id": "reino_unido",
+      "nome": "Reino Unido",
+      "bandeira": "🇬🇧",
+      "capital": "Londres",
+      "coord": [
+        54.5,
+        -2.5
+      ],
+      "schengen": false,
+      "facilidade_entrada": 3,
+      "facilidade_ficar": 2,
+      "idioma": "Inglês",
+      "idioma_facil": true,
+      "custo_mes_eur": {
+        "baixo": 1450,
+        "medio": 1950,
+        "alto": 3000
+      },
+      "melhor_estacao": "Fim da primavera e verão",
+      "tema": {
+        "primaria": "#183977",
+        "secundaria": "#c8102e",
+        "accent": "#f3f6ff",
+        "gradiente": [
+          "#070e32",
+          "#183977"
+        ]
+      },
+      "cidades": [
+        {
+          "nome": "Londres",
+          "coord": [
+            51.507,
+            -0.128
+          ],
+          "custo_mes_eur": 2650
+        },
+        {
+          "nome": "Manchester",
+          "coord": [
+            53.481,
+            -2.243
+          ],
+          "custo_mes_eur": 1750
+        }
+      ],
+      "trabalho": {
+        "local": [
+          "Atendimento em inglês",
+          "Hotéis",
+          "Operações comerciais"
+        ],
+        "remoto": [
+          "Growth e mídia paga",
+          "Customer success PT/EN/ES",
+          "Automação de atendimento",
+          "Suporte remoto para hotéis"
+        ],
+        "facilidade_emprego": 2,
+        "salario_local_mes_eur": {
+          "min": 2600,
+          "max": 3450
+        }
+      },
+      "porque_base": "Manchester permite imersão em inglês com custo menor. Patrocínio em vagas de entrada é difícil.",
+      "destaque": "Outra moeda e um calendário migratório próprio."
+    },
+    {
+      "id": "grecia",
+      "nome": "Grécia",
+      "bandeira": "🇬🇷",
+      "capital": "Atenas",
+      "coord": [
+        39.07,
+        21.82
+      ],
+      "schengen": true,
+      "facilidade_entrada": 4,
+      "facilidade_ficar": 3,
+      "idioma": "Grego",
+      "idioma_facil": false,
+      "custo_mes_eur": {
+        "baixo": 900,
+        "medio": 1200,
+        "alto": 1900
+      },
+      "melhor_estacao": "Primavera e início do outono",
+      "tema": {
+        "primaria": "#0965ba",
+        "secundaria": "#54b3dc",
+        "accent": "#ffffff",
+        "gradiente": [
+          "#06285c",
+          "#0965ba"
+        ]
+      },
+      "cidades": [
+        {
+          "nome": "Atenas",
+          "coord": [
+            37.984,
+            23.728
+          ],
+          "custo_mes_eur": 1300
+        },
+        {
+          "nome": "Tessalônica",
+          "coord": [
+            40.64,
+            22.944
+          ],
+          "custo_mes_eur": 1050
+        }
+      ],
+      "trabalho": {
+        "local": [
+          "Suporte em português",
+          "Turismo sazonal",
+          "Restaurantes"
+        ],
+        "remoto": [
+          "Growth e mídia paga",
+          "Customer success PT/EN/ES",
+          "Automação de atendimento",
+          "Suporte remoto para turismo sazonal"
+        ],
+        "facilidade_emprego": 3,
+        "salario_local_mes_eur": {
+          "min": 1150,
+          "max": 1650
+        }
+      },
+      "porque_base": "Atenas vale pela busca de vagas multilíngues fora das ilhas caras.",
+      "destaque": "Ruínas antigas acima de bairros cheios de cafés."
+    },
+    {
+      "id": "republica_tcheca",
+      "nome": "República Tcheca",
+      "bandeira": "🇨🇿",
+      "capital": "Praga",
+      "coord": [
+        49.82,
+        15.47
+      ],
+      "schengen": true,
+      "facilidade_entrada": 4,
+      "facilidade_ficar": 3,
+      "idioma": "Tcheco",
+      "idioma_facil": false,
+      "custo_mes_eur": {
+        "baixo": 950,
+        "medio": 1300,
+        "alto": 1800
+      },
+      "melhor_estacao": "Fim da primavera e verão",
+      "tema": {
+        "primaria": "#174580",
+        "secundaria": "#d82436",
+        "accent": "#ffffff",
+        "gradiente": [
+          "#071932",
+          "#174580"
+        ]
+      },
+      "cidades": [
+        {
+          "nome": "Praga",
+          "coord": [
+            50.076,
+            14.438
+          ],
+          "custo_mes_eur": 1500
+        },
+        {
+          "nome": "Brno",
+          "coord": [
+            49.195,
+            16.608
+          ],
+          "custo_mes_eur": 1150
+        }
+      ],
+      "trabalho": {
+        "local": [
+          "Serviços compartilhados",
+          "Suporte técnico",
+          "Indústria"
+        ],
+        "remoto": [
+          "Growth e mídia paga",
+          "Customer success PT/EN/ES",
+          "Automação de atendimento",
+          "Suporte remoto para suporte técnico"
+        ],
+        "facilidade_emprego": 3,
+        "salario_local_mes_eur": {
+          "min": 1100,
+          "max": 1850
+        }
+      },
+      "porque_base": "Brno combina ambiente universitário e serviços internacionais com aluguel menor.",
+      "destaque": "Torres góticas e escritórios de tecnologia."
+    },
+    {
+      "id": "hungria",
+      "nome": "Hungria",
+      "bandeira": "🇭🇺",
+      "capital": "Budapeste",
+      "coord": [
+        47.16,
+        19.5
+      ],
+      "schengen": true,
+      "facilidade_entrada": 4,
+      "facilidade_ficar": 2,
+      "idioma": "Húngaro",
+      "idioma_facil": false,
+      "custo_mes_eur": {
+        "baixo": 800,
+        "medio": 1100,
+        "alto": 1550
+      },
+      "melhor_estacao": "Primavera e início do outono",
+      "tema": {
+        "primaria": "#477050",
+        "secundaria": "#ce2939",
+        "accent": "#fff2ce",
+        "gradiente": [
+          "#122a1c",
+          "#477050"
+        ]
+      },
+      "cidades": [
+        {
+          "nome": "Budapeste",
+          "coord": [
+            47.498,
+            19.04
+          ],
+          "custo_mes_eur": 1250
+        },
+        {
+          "nome": "Szeged",
+          "coord": [
+            46.253,
+            20.141
+          ],
+          "custo_mes_eur": 900
+        }
+      ],
+      "trabalho": {
+        "local": [
+          "Suporte multilíngue",
+          "Hotelaria",
+          "Administração"
+        ],
+        "remoto": [
+          "Growth e mídia paga",
+          "Customer success PT/EN/ES",
+          "Automação de atendimento",
+          "Suporte remoto para hotelaria"
+        ],
+        "facilidade_emprego": 3,
+        "salario_local_mes_eur": {
+          "min": 950,
+          "max": 1550
+        }
+      },
+      "porque_base": "Budapeste reúne centrais internacionais. Verificar elegibilidade migratória por nacionalidade.",
+      "destaque": "Duas margens do Danúbio e cafés históricos."
+    },
+    {
+      "id": "croacia",
+      "nome": "Croácia",
+      "bandeira": "🇭🇷",
+      "capital": "Zagreb",
+      "coord": [
+        45.1,
+        15.2
+      ],
+      "schengen": true,
+      "facilidade_entrada": 4,
+      "facilidade_ficar": 3,
+      "idioma": "Croata",
+      "idioma_facil": false,
+      "custo_mes_eur": {
+        "baixo": 950,
+        "medio": 1300,
+        "alto": 2150
+      },
+      "melhor_estacao": "Primavera e início do outono",
+      "tema": {
+        "primaria": "#224da2",
+        "secundaria": "#ed2939",
+        "accent": "#ffffff",
+        "gradiente": [
+          "#091c46",
+          "#224da2"
+        ]
+      },
+      "cidades": [
+        {
+          "nome": "Zagreb",
+          "coord": [
+            45.813,
+            15.977
+          ],
+          "custo_mes_eur": 1250
+        },
+        {
+          "nome": "Split",
+          "coord": [
+            43.509,
+            16.44
+          ],
+          "custo_mes_eur": 1650
+        }
+      ],
+      "trabalho": {
+        "local": [
+          "Hotelaria sazonal",
+          "Restaurantes",
+          "Recepção turística"
+        ],
+        "remoto": [
+          "Growth e mídia paga",
+          "Customer success PT/EN/ES",
+          "Automação de atendimento",
+          "Suporte remoto para restaurantes"
+        ],
+        "facilidade_emprego": 3,
+        "salario_local_mes_eur": {
+          "min": 1150,
+          "max": 1800
+        }
+      },
+      "porque_base": "Zagreb reduz a exposição aos picos de aluguel da costa no verão.",
+      "destaque": "Adriático, muralhas e lagos de água turquesa."
+    },
+    {
+      "id": "polonia",
+      "nome": "Polônia",
+      "bandeira": "🇵🇱",
+      "capital": "Varsóvia",
+      "coord": [
+        51.92,
+        19.15
+      ],
+      "schengen": true,
+      "facilidade_entrada": 4,
+      "facilidade_ficar": 3,
+      "idioma": "Polonês",
+      "idioma_facil": false,
+      "custo_mes_eur": {
+        "baixo": 900,
+        "medio": 1200,
+        "alto": 1650
+      },
+      "melhor_estacao": "Fim da primavera e verão",
+      "tema": {
+        "primaria": "#ab123c",
+        "secundaria": "#dc2951",
+        "accent": "#fff5ed",
+        "gradiente": [
+          "#39091a",
+          "#ab123c"
+        ]
+      },
+      "cidades": [
+        {
+          "nome": "Varsóvia",
+          "coord": [
+            52.23,
+            21.012
+          ],
+          "custo_mes_eur": 1450
+        },
+        {
+          "nome": "Cracóvia",
+          "coord": [
+            50.065,
+            19.945
+          ],
+          "custo_mes_eur": 1200
+        }
+      ],
+      "trabalho": {
+        "local": [
+          "Operações financeiras",
+          "Suporte em português",
+          "Logística"
+        ],
+        "remoto": [
+          "Growth e mídia paga",
+          "Customer success PT/EN/ES",
+          "Automação de atendimento",
+          "Suporte remoto para suporte em português"
+        ],
+        "facilidade_emprego": 4,
+        "salario_local_mes_eur": {
+          "min": 1250,
+          "max": 1950
+        }
+      },
+      "porque_base": "Cracóvia combina serviços compartilhados e vida cultural a pé.",
+      "destaque": "Praças medievais perto de equipes globais."
+    }
+  ],
+  "metodo": [
+    "Estimativas mensais individuais em euros para 2027 com quarto compartilhando o imóvel, alimentação, contas e transporte urbano. Somar viagens, seguro, lazer, reserva e remessas à parte. Cotações locais podem variar.",
+    "Faixas brutas indicativas de emprego em tempo integral, em 12 parcelas equivalentes. Não são pisos legais nem ofertas. Recalcular moedas locais e descontos antes de comparar.",
+    "Notas editoriais de 1 a 5 para Richard. Entrada inclui adaptação e idioma. Permanência considera caminhos de residência. Emprego supõe autorização prévia. Quanto maior, mais fácil. Idioma fácil indica fluência declarada.",
+    "Centros cartográficos aproximados em latitude e longitude. Câmbio ilustrativo configurável."
+  ],
+  "referencias": [
+    "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260130-2",
+    "https://www.numbeo.com/cost-of-living/rankings.jsp?title=2026"
+  ]
+}
