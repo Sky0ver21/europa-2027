@@ -524,6 +524,40 @@ window.Monumentos3D = (function () {
     return g;
   };
 
+  /* ---- TORRE DE PISA (campanário cilíndrico ~56m, 8 andares, mármore; inclina ~4°) ---- */
+  B.torre_pisa = function () {
+    const g = new THREE.Group();
+    const marmore = mat({ color: 0xeee8d8, roughness: 0.7, tex: texturaPedra({ base: '#eee8d8', veios: 'rgba(150,140,110,0.35)', manchas: 22, graoAlpha: 10, fiadas: 6 }), rep: [3, 2] });
+    const R = 7.7;            // raio externo
+    const hBase = 11.0;       // térreo (arcada cega) mais alto
+    const hLog = 6.0;         // cada galeria aberta
+    const nLog = 6;           // 6 galerias
+    // térreo: tambor + pilastras cegas
+    const base = new THREE.Mesh(new THREE.CylinderGeometry(R, R * 1.03, hBase, 48), marmore);
+    base.position.y = hBase / 2; g.add(base);
+    const nP = 15;
+    for (let i = 0; i < nP; i++) { const a = (i / nP) * Math.PI * 2; const pil = new THREE.Mesh(new THREE.BoxGeometry(0.5, hBase * 0.78, 0.9), marmore); pil.position.set(Math.cos(a) * (R + 0.08), hBase * 0.46, Math.sin(a) * (R + 0.08)); pil.rotation.y = -a; g.add(pil); }
+    let y = hBase;
+    for (let L = 0; L < nLog; L++) {
+      const piso = new THREE.Mesh(new THREE.CylinderGeometry(R, R, 0.6, 48), marmore); piso.position.y = y + 0.3; g.add(piso);
+      const parede = new THREE.Mesh(new THREE.CylinderGeometry(R - 1.7, R - 1.7, hLog, 40), marmore); parede.position.y = y + hLog / 2; g.add(parede);
+      const nC = 18;
+      for (let i = 0; i < nC; i++) { const a = (i / nC) * Math.PI * 2; const c = new THREE.Mesh(new THREE.CylinderGeometry(0.27, 0.3, hLog * 0.74, 10), marmore); c.position.set(Math.cos(a) * (R - 0.5), y + 0.6 + hLog * 0.37, Math.sin(a) * (R - 0.5)); g.add(c); }
+      y += hLog;
+    }
+    // campanário (menor) no topo
+    const tp = new THREE.Mesh(new THREE.CylinderGeometry(R, R, 0.6, 48), marmore); tp.position.y = y + 0.3; g.add(tp);
+    const camp = new THREE.Mesh(new THREE.CylinderGeometry(R * 0.72, R * 0.72, hLog * 0.95, 40), marmore); camp.position.y = y + hLog * 0.47; g.add(camp);
+    const nC2 = 12;
+    for (let i = 0; i < nC2; i++) { const a = (i / nC2) * Math.PI * 2; const c = new THREE.Mesh(new THREE.CylinderGeometry(0.3, 0.32, hLog * 0.6, 10), marmore); c.position.set(Math.cos(a) * (R * 0.72 - 0.4), y + 0.6 + hLog * 0.32, Math.sin(a) * (R * 0.72 - 0.4)); g.add(c); }
+    y += hLog;
+    const tampa = new THREE.Mesh(new THREE.CylinderGeometry(R * 0.64, R * 0.72, 0.6, 40), marmore); tampa.position.y = y + 0.3; g.add(tampa);
+    g.traverse(o => { if (o.isMesh) o.castShadow = true; });
+    // INCLINAÇÃO REAL ~4°: pende em torno do eixo X (tomba no eixo Z do modelo)
+    const tilt = new THREE.Group(); tilt.add(g); tilt.rotation.x = 4 * Math.PI / 180;
+    return tilt;
+  };
+
   /* =================== ENQUADRAMENTO / ORIENTAÇÃO =================== */
   // zoom/pitch/bearing pensados por tamanho do monumento; orient = giro do modelo (graus)
   const VIEW = {
@@ -534,7 +568,8 @@ window.Monumentos3D = (function () {
     torre_belem:    { zoom: 17.4, pitch: 60, bearing: 120, orient: 200, raio: 95,  escondeAlt: 35 },
     big_ben:        { zoom: 17.1, pitch: 60, bearing: 40,  orient: 20,  raio: 120, escondeAlt: 40 },
     moinho_holandes:{ zoom: 17.8, pitch: 62, bearing: -25, orient: 0,   raio: 130, escondeAlt: 25 },
-    sagrada_familia:{ zoom: 15.9, pitch: 60, bearing: -35, orient: 0,   raio: 150, escondeAlt: 45 }
+    sagrada_familia:{ zoom: 15.9, pitch: 60, bearing: -35, orient: 0,   raio: 150, escondeAlt: 45 },
+    torre_pisa:     { zoom: 17.7, pitch: 58, bearing: -35, orient: 0,   raio: 100, escondeAlt: 30 }
   };
 
   return {

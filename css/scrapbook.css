@@ -369,3 +369,33 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;heigh
 
 .semanim .reveal{opacity:1 !important;transform:none !important}
 .semanim .secao,.semanim #capa,.semanim #mapa{min-height:auto !important}
+
+/* ===== Diário "Estivemos aqui" + foto (scrapbook) ===== */
+.modal-diario{margin-top:12px;border-top:1px dashed rgba(60,45,20,.35);padding-top:10px}
+.di-linha{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.di-stamp{font-family:var(--fonte-carimbo);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;
+  cursor:pointer;border:2px dashed rgba(60,45,20,.5);background:transparent;color:var(--tinta-suave);
+  padding:7px 14px;border-radius:4px;transform:rotate(-1.5deg)}
+.di-stamp.on{color:#fff7ea;background:var(--carimbo-vermelho,#9c3a2a);border:2px solid rgba(0,0,0,.25);
+  transform:rotate(-3deg);box-shadow:0 2px 0 rgba(0,0,0,.25)}
+.di-foto{font-family:var(--fonte-maq);font-size:.74rem;cursor:pointer;background:var(--papel-claro);
+  border:1.5px solid rgba(60,45,20,.4);color:var(--tinta);padding:7px 12px;border-radius:3px}
+.di-polaroid{position:relative;display:inline-block;margin:14px 0 4px;background:#fffdf7;padding:9px 9px 34px;
+  box-shadow:0 6px 16px rgba(0,0,0,.28);transform:rotate(-2deg);max-width:260px}
+.di-polaroid::before{content:"";position:absolute;top:-10px;left:50%;transform:translateX(-50%) rotate(2deg);
+  width:74px;height:22px;background:rgba(226,210,160,.7);box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.di-polaroid img{display:block;width:100%;height:auto;max-height:230px;object-fit:cover}
+.di-cap{position:absolute;left:9px;right:9px;bottom:7px;border:none;background:transparent;
+  font-family:var(--fonte-mao);font-size:1.05rem;color:var(--tinta-suave);text-align:center;width:calc(100% - 18px)}
+.di-rm{position:absolute;top:-9px;right:-9px;width:24px;height:24px;border-radius:50%;border:none;cursor:pointer;
+  background:#3a2d22;color:#fff;font-size:.8rem;line-height:1;box-shadow:0 2px 5px rgba(0,0,0,.3)}
+/* carimbo e mini-polaroid nos cards do folheto */
+.pf-panel{position:relative}
+.pf-selo{position:absolute;top:8px;right:10px;font-family:var(--fonte-carimbo);font-size:.66rem;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--carimbo-vermelho,#9c3a2a);border:2px solid var(--carimbo-vermelho,#9c3a2a);
+  border-radius:4px;padding:2px 7px;transform:rotate(7deg);opacity:.9}
+.pf-panel.foi{box-shadow:0 0 0 2px rgba(156,58,42,.18),0 8px 20px rgba(0,0,0,.14)}
+.pf-polaroid{display:inline-block;background:#fffdf7;padding:6px 6px 22px;margin:6px 0;box-shadow:0 4px 12px rgba(0,0,0,.24);
+  transform:rotate(-1.5deg);max-width:170px}
+.pf-polaroid img{display:block;width:100%;height:110px;object-fit:cover}
+.pf-polaroid figcaption{font-family:var(--fonte-mao);font-size:.95rem;color:var(--tinta-suave);text-align:center;margin-top:2px}

@@ -1,0 +1,119 @@
+{
+  "fonte": "CONTEXTO-RICHARD-KELLY-EUROPA-2027.md • seção 5",
+  "cambio_eur_brl": 6.5,
+  "capital_brl": 20000,
+  "orcamento_mensal_eur": [
+    {
+      "item": "Hospedagem econômica",
+      "valor": 650
+    },
+    {
+      "item": "Alimentação",
+      "valor": 300
+    },
+    {
+      "item": "Transporte local",
+      "valor": 80
+    },
+    {
+      "item": "Viagens entre países",
+      "valor": 150
+    },
+    {
+      "item": "Internet e celular",
+      "valor": 30
+    },
+    {
+      "item": "Seguro",
+      "valor": 60
+    },
+    {
+      "item": "Lazer",
+      "valor": 150
+    },
+    {
+      "item": "Imprevistos",
+      "valor": 180
+    }
+  ],
+  "remessas_eur": [
+    {
+      "item": "Ajuda à mãe",
+      "valor": 500
+    },
+    {
+      "item": "Filha",
+      "valor": 1000
+    }
+  ],
+  "cenarios_renda": [
+    {
+      "renda_liquida": 1500,
+      "saldo": -1600
+    },
+    {
+      "renda_liquida": 2000,
+      "saldo": -1100
+    },
+    {
+      "renda_liquida": 3100,
+      "saldo": 0
+    },
+    {
+      "renda_liquida": 4000,
+      "saldo": 900
+    },
+    {
+      "renda_liquida": 5000,
+      "saldo": 1900
+    }
+  ],
+  "simulador": {
+    "renda": {
+      "min": 0,
+      "max": 6000,
+      "passo": 100,
+      "default": 3100
+    },
+    "custo_pessoal": {
+      "min": 900,
+      "max": 2500,
+      "passo": 50,
+      "default": 1600
+    },
+    "remessa": {
+      "min": 0,
+      "max": 1500,
+      "passo": 50,
+      "default": 1500
+    }
+  },
+  "formula": "saldo = renda_liquida - custo_pessoal - remessa",
+  "totais_eur": [
+    {
+      "meses": 1,
+      "pessoal": 1600,
+      "remessas": 1500,
+      "total": 3100
+    },
+    {
+      "meses": 6,
+      "pessoal": 9600,
+      "remessas": 9000,
+      "total": 18600
+    },
+    {
+      "meses": 12,
+      "pessoal": 19200,
+      "remessas": 18000,
+      "total": 37200
+    }
+  ],
+  "observacoes": [
+    "Estimativa individual de Richard. R$ 20 mil é teto previsto, ainda a confirmar. Câmbio ilustrativo configurável, sem taxas, spread ou IOF.",
+    "Na referência de R$ 6,50 por euro, o teto equivale a € 3.076,92. Cobre 1,92 mês pessoal ou 0,99 mês com remessas, antes do embarque.",
+    "Cotar ida e volta, documentos e caução à parte. Separar o retorno de emergência. Descontar obrigações brasileiras sem duplicar despesas.",
+    "Usar renda disponível após tributos e contribuições. A meta para a filha não altera a pensão devida. Confirmar valor vigente e priorizar seu pagamento.",
+    "Kelly precisa de orçamento próprio. Se houver dois quartos simultâneos durante viagens, incluir ambos."
+  ]
+}

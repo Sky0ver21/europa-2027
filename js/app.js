@@ -168,11 +168,16 @@ function painelPasseioHTML(p,i){
   const dica=p.dica||'';
   const cur=(p.curiosidades||[]).slice(0,3);
   const custo=p.custo_aprox_eur?fmtE(p.custo_aprox_eur):'grátis';
-  return `<article class="pf-panel" data-i="${i}">
+  const v=(typeof diarioDe==='function'?diarioDe(p.id):null)||{};
+  const selo=v.feito?`<div class="pf-selo">✓ fomos</div>`:'';
+  const mini=v.foto?`<figure class="pf-polaroid"><img src="${v.foto}" alt="">${v.cap?`<figcaption>${v.cap}</figcaption>`:''}</figure>`:'';
+  return `<article class="pf-panel${v.feito?' foi':''}" data-i="${i}">
+    ${selo}
     <div class="pf-top"><span>${EMOJI_TIPO[p.tipo]||'📍'} ${p.tipo||''}</span><span class="pf-est">${p.melhor_estacao||''}</span></div>
     <div class="pf-num">Parada ${String(i+1).padStart(2,'0')}</div>
     <h3 class="pf-nome">${p.nome}</h3>
     <div class="pf-local">${p.cidade} · ${custo}</div>
+    ${mini}
     <p class="pf-texto">${texto}</p>
     ${cur.length?`<ul class="pf-cur">${cur.map(c=>`<li>${c}</li>`).join('')}</ul>`:''}
     <div class="pf-pe">
@@ -217,6 +222,7 @@ function abrirPasseio(p){
   $('#modal-nome').textContent=p.nome;
   $('#modal-local').textContent=`${p.cidade} · voando até o local real (3D)`;
   $('#modal-curiosidades').innerHTML=(p.curiosidades||[]).map(c=>`<li>${c}</li>`).join('');
+  renderDiario(p);
   // estação começa na melhor do passeio
   estacaoAtual=p.melhor_estacao||'primavera';
   $$('.est').forEach(b=>b.classList.toggle('est-on',b.dataset.est===estacaoAtual));
@@ -240,6 +246,35 @@ function fecharModal(){
   const md=$('#modal'); md.classList.remove('on'); md.setAttribute('aria-hidden','true');
   if(window.Mundo3D&&window.Mundo3D.parar)window.Mundo3D.parar();
 }
+
+/* ===== Diário "Estivemos aqui" + foto — salvo no próprio aparelho (localStorage) ===== */
+const DIARIO_KEY='europa2027_visitas';
+function diarioTudo(){ try{return JSON.parse(localStorage.getItem(DIARIO_KEY)||'{}');}catch(_){return{};} }
+function diarioGravar(d){ try{localStorage.setItem(DIARIO_KEY,JSON.stringify(d));return true;}catch(e){ alert('Não consegui salvar (memória do navegador cheia). Tente uma foto menor ou remova alguma.'); return false; } }
+function diarioDe(id){ return diarioTudo()[id]||null; }
+function diarioSet(id,obj){ const d=diarioTudo(); if(obj&&(obj.feito||obj.foto)) d[id]=obj; else delete d[id]; return diarioGravar(d); }
+function fotoParaDataURL(file, cb){
+  const img=new Image(); const url=URL.createObjectURL(file);
+  img.onload=()=>{ const max=900; let w=img.width,h=img.height; if(w>h&&w>max){h=Math.round(h*max/w);w=max;} else if(h>=w&&h>max){w=Math.round(w*max/h);h=max;}
+    const c=document.createElement('canvas'); c.width=w; c.height=h; c.getContext('2d').drawImage(img,0,0,w,h);
+    URL.revokeObjectURL(url); try{cb(c.toDataURL('image/jpeg',0.82));}catch(_){cb(null);} };
+  img.onerror=()=>{URL.revokeObjectURL(url);cb(null);};
+  img.src=url;
+}
+function renderDiario(p){
+  const box=$('#modal-diario'); if(!box||!p) return;
+  const v=diarioDe(p.id)||{}; const feito=!!v.feito;
+  box.innerHTML=`<div class="di-linha">
+      <button class="di-stamp${feito?' on':''}" id="di-toggle">${feito?'✓ Estivemos aqui':'marcar que fomos'}</button>
+      <button class="di-foto" id="di-addfoto">📷 ${v.foto?'trocar foto':'colar foto'}</button>
+    </div>
+    ${v.foto?`<figure class="di-polaroid"><button class="di-rm" id="di-rm" title="remover foto">✕</button><img src="${v.foto}" alt="nossa foto em ${p.nome}"><input class="di-cap" id="di-cap" maxlength="60" placeholder="escreva algo…" value="${(v.cap||'').replace(/"/g,'&quot;')}"></figure>`:''}`;
+  $('#di-toggle').onclick=()=>{ const cur=diarioDe(p.id)||{}; cur.feito=!cur.feito; if(cur.feito)cur.quando=cur.quando||new Date().toISOString().slice(0,10); diarioSet(p.id,cur); renderDiario(p); atualizaBadgePasseios(); };
+  $('#di-addfoto').onclick=()=>{ const inp=$('#diario-file'); if(!inp)return; inp.onchange=()=>{ const f=inp.files&&inp.files[0]; inp.value=''; if(!f)return; fotoParaDataURL(f,(du)=>{ if(!du){alert('Não consegui ler essa imagem.');return;} const cur=diarioDe(p.id)||{}; cur.foto=du; cur.feito=true; if(diarioSet(p.id,cur)){renderDiario(p); atualizaBadgePasseios();} }); }; inp.click(); };
+  const rm=$('#di-rm'); if(rm) rm.onclick=()=>{ const cur=diarioDe(p.id)||{}; delete cur.foto; delete cur.cap; diarioSet(p.id,cur); renderDiario(p); atualizaBadgePasseios(); };
+  const cap=$('#di-cap'); if(cap) cap.onchange=()=>{ const cur=diarioDe(p.id)||{}; cur.cap=cap.value; diarioSet(p.id,cur); };
+}
+function atualizaBadgePasseios(){ if($('#pf-folheto')&&paisSel){ renderPasseios(); } }
 
 
 /* ===========================================================

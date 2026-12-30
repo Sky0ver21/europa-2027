@@ -27,13 +27,17 @@
 
     <nav class="abas" aria-label="Visões">
       <button class="aba" data-setview="geral">Visão geral</button>
+      <button class="aba" data-setview="richard">Plano · Richard</button>
+      <button class="aba" data-setview="kelly">Plano · Kelly</button>
     </nav>
 
     <nav class="menu" aria-label="Seções">
       <a href="#mapa">Mapa</a>
       <a href="#paises">Países</a>
       <a href="#passeios">Passeios</a>
+      <a href="#financas">Finanças</a>
       <a href="#permanencia">Ficar + tempo</a>
+      <a href="#plano">Plano</a>
       <button id="btn-pdf" class="btn-pdf" title="Salvar em PDF">PDF</button>
     </nav>
   </div>
@@ -109,7 +113,17 @@
   <div id="panfleto" class="panfleto"></div>
 </section>
 
-
+<!-- ===== FINANÇAS ===== -->
+<section id="financas" class="secao">
+  <div class="secao-cab">
+    <span class="secao-num">04</span>
+    <h2 class="secao-titulo">A conta na mesa</h2>
+    <p class="secao-nota handnote">mexa nos controles e veja o saldo</p>
+  </div>
+  <div id="financas-box" class="financas-box">
+    <p class="handnote">carregando o simulador…</p>
+  </div>
+</section>
 
 <!-- ===== PERMANÊNCIA ===== -->
 <section id="permanencia" class="secao">
@@ -121,7 +135,15 @@
   <div id="permanencia-grid" class="permanencia-grid"></div>
 </section>
 
-
+<!-- ===== PLANO ===== -->
+<section id="plano" class="secao">
+  <div class="secao-cab">
+    <span class="secao-num">06</span>
+    <h2 class="secao-titulo" id="plano-titulo">O plano</h2>
+    <p class="secao-nota handnote">muda conforme a visão escolhida lá em cima</p>
+  </div>
+  <div id="plano-box" class="plano-box"></div>
+</section>
 
 </main>
 
@@ -148,6 +170,8 @@
       <p id="modal-local" class="handnote">—</p>
       <ul id="modal-curiosidades"></ul>
       <p class="modal-dica3d">🛰️ cena 3D real — arraste pra girar, role pra aproximar · troque a estação acima</p>
+      <div id="modal-diario" class="modal-diario"></div>
+      <input type="file" id="diario-file" accept="image/*" style="display:none">
     </div>
   </div>
 </div>

@@ -1,0 +1,131 @@
+{
+ "geral": {
+  "titulo": "Projeto Europa 2027 • Uma base em Braga, três países em seis meses",
+  "fonte": "CONTEXTO-RICHARD-KELLY-EUROPA-2027.md • seções 1 a 6 e Anexo B",
+  "resumo": "Portugal é a primeira escolha. Em Braga, o português facilita entrevistas e tarefas diárias, e o Porto amplia as opções de emprego e lazer. Comparar quarto, contas e transporte com uma proposta concreta antes de escolher o endereço.\n\nA ideia inicial de três blocos de 60 dias precisa de ajuste. Com residência portuguesa válida e sem visitas prévias que consumam o limite, a proposta reserva 100 dias para Portugal, 40 para a Espanha e 40 para a Itália. São três mudanças de país com a volta à base. As viagens dependem de folgas ou de permissão específica para trabalhar no destino.\n\nA participação de Kelly é opcional. Cada pessoa precisa fechar documentação, renda, reserva e calendário próprios. Sem condições para seis meses, adiar ou fazer apenas uma visita curta já financiada.",
+  "pilares": [
+   "Portugal como base legal",
+   "Renda líquida comprovada e reserva de retorno",
+   "Viagens compatíveis com o trabalho",
+   "Orçamentos independentes"
+  ],
+  "timeline": [
+   {
+    "mes": "Janeiro/2027",
+    "acoes": [
+     "Consultar o consulado competente em São Paulo e iniciar a via elegível.",
+     "Enviar currículos e levantar o custo completo de três quartos em Braga."
+    ]
+   },
+   {
+    "mes": "Fevereiro/2027",
+    "acoes": [
+     "Conferir autorizações, seguro, recursos, histórico Schengen e retorno.",
+     "Trocar reservas rígidas por datas flexíveis enquanto houver pendências."
+    ]
+   },
+   {
+    "mes": "Março/2027",
+    "acoes": [
+     "Embarcar somente com condições confirmadas. Usar os primeiros 60 dias em Portugal para instalar a base e medir o gasto real."
+    ]
+   },
+   {
+    "mes": "Maio/2027",
+    "acoes": [
+     "Com título válido, testar 40 dias na Espanha a partir de Valência. Se o emprego exigir presença, usar somente folgas."
+    ]
+   },
+   {
+    "mes": "Junho e julho/2027",
+    "acoes": [
+     "Voltar a Braga por 40 dias. Conferir extratos, dias de ausência e custo de manter o quarto durante viagens."
+    ]
+   },
+   {
+    "mes": "Agosto e setembro/2027",
+    "acoes": [
+     "Reservar até 40 dias para italiano em Turim e visitas a Roma ou Florença.",
+     "Retornar à base ou ao Brasil. Só ampliar para 12 meses com título, renda e reserva suficientes. Recalcular a janela móvel sem repetir o ciclo automaticamente."
+    ]
+   }
+  ],
+  "sequencia_paises_recomendada": [
+   "portugal",
+   "espanha",
+   "portugal",
+   "italia"
+  ],
+  "dias_por_etapa": [
+   60,
+   40,
+   40,
+   40
+  ],
+  "porque": "O espanhol fluente facilita a primeira saída. A volta ao Minho divide as ausências e permite ajustar o orçamento antes da imersão em italiano. Os 80 dias previstos fora da base deixam 10 de margem no limite de visitas. Contar qualquer dia de trânsito nos demais países e revalidar em fonte oficial."
+ },
+ "richard": {
+  "titulo": "Plano para Richard",
+  "resumo": "Com cerca de dez anos em marketing e estratégia e fluência em português, inglês e espanhol, Richard pode começar por equipes internacionais. Entende italiano e quer ganhar fluência na rua. A prioridade é sustentar a autonomia sem comprometer a pensão e o contato com a filha no Brasil.",
+  "trabalho_alvo": [
+   "Growth, mídia paga e web design",
+   "Automação com IA e n8n",
+   "Customer success e suporte PT/EN/ES",
+   "Call center, cafés, hotelaria ou indústria com autorização"
+  ],
+  "renda_alvo_eur": "€ 4.000 a € 5.000 líquidos por mês, meta de médio prazo",
+  "passos": [
+   "Preparar um caso de aquisição e uma demonstração de automação com dados fictícios em três idiomas.",
+   "Perguntar em entrevista de quais países é permitido trabalhar e obter resposta por escrito.",
+   "Se a oportunidade for presencial, fixar residência perto do emprego e viajar nas folgas.",
+   "Confirmar pensão e organizar chamadas com a filha. Planejar € 1.000 para ela e € 500 para a mãe de Richard por mês conforme renda e obrigações."
+  ],
+  "riscos": [
+   "R$ 20 mil previstos cobrem menos de um mês com remessas antes dos custos de partida.",
+   "Uma vaga de entrada dificilmente cobre € 3.100 líquidos.",
+   "Passaportes brasileiro e mexicano não dão direito automático a trabalhar na Europa."
+  ],
+  "destaques_viagem": [
+   "lx_factory",
+   "boqueria",
+   "campo_fiori",
+   "station_f"
+  ]
+ },
+ "kelly": {
+  "titulo": "Plano para Kelly",
+  "resumo": "Kelly tem o perfil que a Europa turística contrata: recepção, atendimento e caixa bilíngue (Pururucas, Ago/2024–Jan/2026), recepção de hospital com telefonia multilinhas (Prefeitura de Louveira), treinamento de equipe e rotinas administrativas/financeiras. Soma Direito (cursando, UNIP), Gerência Master (Microlins) e curso de Comissária de Bordo concluído. E — o mais importante pra fora — já fala inglês intermediário (B1) e tem base de francês, italiano e espanhol (A1). Começar por Portugal (idioma) reduz o atrito; depois hotelaria/turismo abrem portas em Espanha e Itália.",
+  "trabalho_alvo": [
+   "Recepção / atendimento em hotéis e pousadas (hospitalidade)",
+   "Atendimento ao cliente bilíngue (PT/EN) — lojas, cafés, turismo",
+   "Recepcionista / front desk e rotinas administrativas",
+   "Ground staff / atendimento em aeroporto (aproveita o curso de comissária)",
+   "Caixa e suporte em comércio e restaurantes"
+  ],
+  "idiomas": [
+   "Inglês B1 (intermediário)",
+   "Francês A1",
+   "Italiano A1",
+   "Espanhol A1"
+  ],
+  "passos": [
+   "Traduzir e enxugar o CV para inglês (e versão em espanhol) — focar hospitalidade + atendimento bilíngue",
+   "Portugal como primeira base: idioma, custo menor e muita vaga em turismo/hotelaria",
+   "Puxar o inglês do B1 pra um B2 funcional antes de março (apps + prática diária)",
+   "Buscar vagas de temporada (março–setembro) em hotéis, hostels e restaurantes",
+   "Confirmar situação da graduação em Direito e da moto parcelada antes de viajar"
+  ],
+  "riscos": [
+   "Diplomas e curso de comissária podem não ter equivalência automática na Europa — confirmar",
+   "Vagas de hotelaria de temporada costumam ser presenciais e sazonais",
+   "Inglês A1 em francês/italiano limita certas vagas — priorizar PT/EN/ES no começo"
+  ],
+  "destaques_viagem": [
+   "torre_belem",
+   "cafés charmosos em Lisboa/Porto",
+   "praias do Algarve",
+   "vilarejos medievais"
+  ],
+  "observacao": "Cenário próprio e opcional de Kelly. Idiomas e experiências vêm do CV dela (dez/2026); confirmar equivalência de cursos e documentos antes de decidir."
+ }
+}

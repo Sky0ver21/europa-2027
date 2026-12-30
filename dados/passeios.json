@@ -900,6 +900,2023 @@
       "vegetacao": "floreiras urbanas",
       "texto": "No centro da praça principal de Cracóvia, as arcadas do Mercado dos Tecidos abrigam um corredor de pequenas lojas. Entre peças de madeira e joias de âmbar, olhe para o alto para ver os brasões das cidades polonesas.",
       "dica": "Passe pelas arcadas externas para ver os dois lados da praça."
+    },
+    {
+      "id": "pt_jeronimos",
+      "pais": "portugal",
+      "cidade": "Lisboa",
+      "nome": "Mosteiro dos Jerónimos",
+      "coord": [
+        38.6979,
+        -9.2063
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Percorra os dois pisos do claustro.",
+      "curiosidades": [
+        "Estilo manuelino",
+        "Fundação de D. Manuel I",
+        "Túmulo de Camões na igreja",
+        "Patrimônio Mundial"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 18,
+      "vegetacao": "jardins de Belém",
+      "texto": "A luz desenha rendas no chão das galerias. Procurem cordas e folhas esculpidas nas colunas de pedra clara.",
+      "dica": "Confira os acessos separados da igreja e do claustro."
+    },
+    {
+      "id": "pt_ribeira",
+      "pais": "portugal",
+      "cidade": "Porto",
+      "nome": "Praça da Ribeira",
+      "coord": [
+        41.1405,
+        -8.613
+      ],
+      "tipo": "bairro",
+      "perfil": "ambos",
+      "resumo": "Caminhe pelas fachadas coloridas à beira do Douro.",
+      "curiosidades": [
+        "Centro histórico",
+        "Vista para Gaia",
+        "Ponte Luís I a leste",
+        "Fonte monumental"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 0,
+      "vegetacao": "cais de pedra",
+      "texto": "Varandas de ferro se empilham sobre as arcadas do cais. Sigam o som dos barcos até a ponte e olhem para as caves na outra margem.",
+      "dica": "Use calçados com aderência na calçada molhada."
+    },
+    {
+      "id": "pt_lello",
+      "pais": "portugal",
+      "cidade": "Porto",
+      "nome": "Livraria Lello",
+      "coord": [
+        41.1469,
+        -8.6148
+      ],
+      "tipo": "cultura",
+      "perfil": "ambos",
+      "resumo": "Suba a escada vermelha até a galeria de livros.",
+      "curiosidades": [
+        "Aberta em 1906",
+        "Fachada neogótica",
+        "Vitrais no teto",
+        "Rua das Carmelitas"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 10,
+      "vegetacao": "rua pavimentada",
+      "texto": "A escada se divide em dois braços curvos entre estantes altas. No andar de cima, a luz colorida do vitral cai sobre a madeira escura.",
+      "dica": "Reserve um horário de entrada online."
+    },
+    {
+      "id": "pt_obidos",
+      "pais": "portugal",
+      "cidade": "Óbidos",
+      "nome": "Vila murada de Óbidos",
+      "coord": [
+        39.3608,
+        -9.157
+      ],
+      "tipo": "bairro",
+      "perfil": "ambos",
+      "resumo": "Siga pela Rua Direita até o castelo.",
+      "curiosidades": [
+        "Muralhas medievais",
+        "Porta da Vila com azulejos",
+        "Tradição da ginjinha",
+        "Igreja de Santa Maria"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 0,
+      "vegetacao": "buganvílias",
+      "texto": "Faixas azuis e amarelas contornam as casas caiadas. Entrem nas travessas estreitas para ver flores pendendo dos muros.",
+      "dica": "Faça o percurso pelo interior da vila se tiver vertigem."
+    },
+    {
+      "id": "pt_benagil",
+      "pais": "portugal",
+      "cidade": "Lagoa",
+      "nome": "Gruta de Benagil",
+      "coord": [
+        37.0873,
+        -8.4258
+      ],
+      "tipo": "natureza",
+      "perfil": "ambos",
+      "resumo": "Veja a abertura no teto da gruta em passeio de barco.",
+      "curiosidades": [
+        "Costa do Algarve",
+        "Erosão marinha",
+        "Praia interna",
+        "Duas entradas pelo mar"
+      ],
+      "melhor_estacao": "verão",
+      "custo_aprox_eur": 35,
+      "vegetacao": "falésias calcárias",
+      "texto": "Uma coluna de luz atravessa a claraboia natural e ilumina a areia. Do barco, acompanhem as faixas douradas da rocha acima da água verde.",
+      "dica": "Escolha operador autorizado e planeje a visita sem desembarque."
+    },
+    {
+      "id": "pt_cascais",
+      "pais": "portugal",
+      "cidade": "Cascais",
+      "nome": "Praia da Ribeira de Cascais",
+      "coord": [
+        38.69666,
+        -9.41986
+      ],
+      "tipo": "praia",
+      "perfil": "ambos",
+      "resumo": "Passeie pela baía junto aos barcos de pesca.",
+      "curiosidades": [
+        "Também chamada Praia dos Pescadores",
+        "Centro de Cascais",
+        "Perto da cidadela",
+        "Orla atlântica"
+      ],
+      "melhor_estacao": "verão",
+      "custo_aprox_eur": 0,
+      "vegetacao": "areia e palmeiras",
+      "texto": "Barquinhos balançam diante da pequena faixa de areia. Sigam pelo calçadão até o paredão da fortaleza para sentir a brisa salgada.",
+      "dica": "Da estação de trem, vá a pé pelo centro."
+    },
+    {
+      "id": "pt_evora",
+      "pais": "portugal",
+      "cidade": "Évora",
+      "nome": "Templo Romano de Évora",
+      "coord": [
+        38.57306,
+        -7.90778
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Contorne as colunas no Largo do Conde de Vila Flor.",
+      "curiosidades": [
+        "Época imperial romana",
+        "Capitéis coríntios",
+        "Conhecido como Templo de Diana",
+        "Centro histórico da UNESCO"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 0,
+      "vegetacao": "jardim urbano",
+      "texto": "O granito áspero dos fustes contrasta com o mármore claro dos capitéis. Do jardim vizinho, vejam as colunas recortadas contra o céu do Alentejo.",
+      "dica": "Combine a caminhada com a Sé, a poucos passos."
+    },
+    {
+      "id": "es_alhambra",
+      "pais": "espanha",
+      "cidade": "Granada",
+      "nome": "Alhambra",
+      "coord": [
+        37.176,
+        -3.588
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Explore os Palácios Nasridas e o Generalife.",
+      "curiosidades": [
+        "Fortaleza em uma colina",
+        "Pátio dos Leões",
+        "Herança nasrida",
+        "Patrimônio Mundial"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 23,
+      "vegetacao": "jardins e ciprestes",
+      "texto": "A água corre por canais finos entre pátios de mármore. Sob os arcos, desenhos de gesso parecem se desfazer em pequenas gotas.",
+      "dica": "Respeite o horário específico dos Palácios Nasridas."
+    },
+    {
+      "id": "es_guell",
+      "pais": "espanha",
+      "cidade": "Barcelona",
+      "nome": "Park Güell",
+      "coord": [
+        41.4145,
+        2.1527
+      ],
+      "tipo": "parque",
+      "perfil": "ambos",
+      "resumo": "Procure a salamandra de mosaico na escadaria.",
+      "curiosidades": [
+        "Projeto de Gaudí",
+        "Banco ondulado",
+        "Sala Hipostila",
+        "Encomenda de Eusebi Güell"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 18,
+      "vegetacao": "pinheiros e palmeiras",
+      "texto": "Cacos de cerâmica brilham nas curvas do banco. Da praça alta, contemplem os telhados até a faixa azul do Mediterrâneo.",
+      "dica": "Reserve a entrada com hora marcada."
+    },
+    {
+      "id": "es_cordoba",
+      "pais": "espanha",
+      "cidade": "Córdoba",
+      "nome": "Mesquita-Catedral de Córdoba",
+      "coord": [
+        37.8789,
+        -4.7794
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Atravesse a mata de colunas sob arcos bicolores.",
+      "curiosidades": [
+        "Origem no século VIII",
+        "Mihrab ornamentado",
+        "Catedral católica",
+        "Pátio das Laranjeiras"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 14,
+      "vegetacao": "laranjeiras",
+      "texto": "Na penumbra, arcos vermelhos e claros se repetem em fileiras. No centro, a luz se abre sobre a nave renascentista.",
+      "dica": "Confira os horários de culto antes da visita."
+    },
+    {
+      "id": "es_palacio",
+      "pais": "espanha",
+      "cidade": "Madri",
+      "nome": "Palácio Real de Madri",
+      "coord": [
+        40.418,
+        -3.7143
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Visite os salões de cerimônia da monarquia espanhola.",
+      "curiosidades": [
+        "Século XVIII",
+        "Antigo local do Alcázar",
+        "Sala do Trono",
+        "Frente à Catedral da Almudena"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 18,
+      "vegetacao": "jardins formais",
+      "texto": "A escadaria de pedra conduz a salas de lustres e afrescos. Procurem os leões dourados junto aos tronos de veludo vermelho.",
+      "dica": "Verifique fechamentos por cerimônias oficiais."
+    },
+    {
+      "id": "es_alcazar",
+      "pais": "espanha",
+      "cidade": "Sevilha",
+      "nome": "Real Alcázar de Sevilha",
+      "coord": [
+        37.383,
+        -5.9915
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Passe dos pátios mudéjares aos jardins reais.",
+      "curiosidades": [
+        "Palácio de Pedro I",
+        "Pátio das Donzelas",
+        "Salão dos Embaixadores",
+        "Patrimônio Mundial"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 16,
+      "vegetacao": "laranjeiras e palmeiras",
+      "texto": "Azulejos geométricos acompanham o espelho de água do pátio. No salão, levantem os olhos para a cúpula de madeira dourada.",
+      "dica": "Leve o documento usado na reserva."
+    },
+    {
+      "id": "es_concha",
+      "pais": "espanha",
+      "cidade": "San Sebastián",
+      "nome": "Praia de La Concha",
+      "coord": [
+        43.3175,
+        -1.986667
+      ],
+      "tipo": "praia",
+      "perfil": "ambos",
+      "resumo": "Caminhe pela curva da baía até os jardins de Alderdi Eder.",
+      "curiosidades": [
+        "País Basco",
+        "Ilha de Santa Clara",
+        "Grade branca na orla",
+        "Entre os montes Urgull e Igueldo"
+      ],
+      "melhor_estacao": "verão",
+      "custo_aprox_eur": 0,
+      "vegetacao": "areia urbana",
+      "texto": "A areia úmida reflete os prédios da orla. Na maré baixa, tirem os sapatos para acompanhar o recuo das ondas.",
+      "dica": "Consulte a maré para encontrar mais espaço na areia."
+    },
+    {
+      "id": "es_bilbao",
+      "pais": "espanha",
+      "cidade": "Bilbao",
+      "nome": "Museu Guggenheim Bilbao",
+      "coord": [
+        43.2687,
+        -2.934
+      ],
+      "tipo": "museu",
+      "perfil": "ambos",
+      "resumo": "Veja arte contemporânea junto à ria de Bilbao.",
+      "curiosidades": [
+        "Projeto de Frank Gehry",
+        "Aberto em 1997",
+        "Revestimento de titânio",
+        "Puppy de Jeff Koons"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 18,
+      "vegetacao": "canteiros floridos",
+      "texto": "As placas metálicas mudam de tom com as nuvens. Na entrada, um cão gigante coberto de flores recebe quem vem da praça.",
+      "dica": "Reserve tempo para contornar o edifício pelo rio."
+    },
+    {
+      "id": "it_pisa",
+      "pais": "italia",
+      "cidade": "Pisa",
+      "nome": "Torre de Pisa",
+      "coord": [
+        43.723,
+        10.3966
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Suba o campanário inclinado da catedral.",
+      "curiosidades": [
+        "Obras iniciadas em 1173",
+        "Solo instável",
+        "Oito níveis",
+        "Praça dos Milagres"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 20,
+      "landmark3d": "torre_pisa",
+      "vegetacao": "praça gramada",
+      "texto": "Fileiras de arcos claros se inclinam sobre o gramado. Na escada em espiral, o peso do corpo parece mudar de lado a cada volta.",
+      "dica": "Guarde a mochila no depósito antes da subida."
+    },
+    {
+      "id": "it_marcos",
+      "pais": "italia",
+      "cidade": "Veneza",
+      "nome": "Praça São Marcos",
+      "coord": [
+        45.434,
+        12.338
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Atravesse as arcadas até a basílica.",
+      "curiosidades": [
+        "Campanário isolado",
+        "Torre do Relógio",
+        "Palácio Ducal ao lado",
+        "Antigas Procuradorias"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 0,
+      "vegetacao": "praça de pedra",
+      "texto": "Os mosaicos dourados reluzem acima dos portais. Caminhem até as duas colunas da Piazzetta para ouvir a água bater nos ancoradouros.",
+      "dica": "Consulte a previsão de maré alta."
+    },
+    {
+      "id": "it_vaticano",
+      "pais": "italia",
+      "cidade": "Cidade do Vaticano",
+      "nome": "Basílica de São Pedro",
+      "coord": [
+        41.9022,
+        12.4539
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Conheça a Pietà e o baldaquino de Bernini.",
+      "curiosidades": [
+        "Cúpula projetada por Michelangelo",
+        "Consagrada em 1626",
+        "Praça com colunatas",
+        "Estado do Vaticano"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 0,
+      "vegetacao": "praça pavimentada",
+      "texto": "Raios de luz atravessam a imensa cúpula. Junto ao altar, as colunas retorcidas de bronze parecem subir em espiral.",
+      "dica": "Cubra ombros e joelhos para entrar."
+    },
+    {
+      "id": "it_duomo",
+      "pais": "italia",
+      "cidade": "Milão",
+      "nome": "Duomo de Milão",
+      "coord": [
+        45.46417,
+        9.19139
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Percorra os terraços entre as agulhas de mármore.",
+      "curiosidades": [
+        "Obras iniciadas em 1386",
+        "Estilo gótico",
+        "Madonnina dourada",
+        "Mármore de Candoglia"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 25,
+      "vegetacao": "praça urbana",
+      "texto": "No telhado, estátuas e pináculos ficam à altura dos olhos. O mármore ganha reflexos rosados sobre a praça movimentada.",
+      "dica": "Escolha o ingresso que inclua os terraços."
+    },
+    {
+      "id": "it_pompeia",
+      "pais": "italia",
+      "cidade": "Pompeia",
+      "nome": "Parque Arqueológico de Pompeia",
+      "coord": [
+        40.75,
+        14.486
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Caminhe pelo fórum e pelas ruas romanas.",
+      "curiosidades": [
+        "Erupção de 79 d.C.",
+        "Vesúvio ao norte",
+        "Termas antigas",
+        "Casas com afrescos"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 22,
+      "vegetacao": "pinheiros e vinhas",
+      "texto": "Sulcos de rodas atravessam as pedras escuras da rua. Espiem os átrios das casas abertas para descobrir paredes pintadas de vermelho.",
+      "dica": "Leve água e calçados firmes para o piso irregular."
+    },
+    {
+      "id": "it_trevi",
+      "pais": "italia",
+      "cidade": "Roma",
+      "nome": "Fontana di Trevi",
+      "coord": [
+        41.9009,
+        12.4833
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Admire a fonte da parte alta da praça.",
+      "curiosidades": [
+        "Projeto de Nicola Salvi",
+        "Concluída em 1762",
+        "Oceano ao centro",
+        "Aqueduto Acqua Vergine"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 0,
+      "vegetacao": "praça mineral",
+      "texto": "O som da cascata chega pelas ruelas antes da vista da fonte. Cavalos de pedra avançam sobre a água turquesa aos pés do palácio.",
+      "dica": "Para ver de graça, fique fora da área controlada junto à bacia."
+    },
+    {
+      "id": "it_positano",
+      "pais": "italia",
+      "cidade": "Positano",
+      "nome": "Spiaggia Grande de Positano",
+      "coord": [
+        40.62763,
+        14.4872
+      ],
+      "tipo": "praia",
+      "perfil": "ambos",
+      "resumo": "Veja a Costa Amalfitana da praia central.",
+      "curiosidades": [
+        "Golfo de Salerno",
+        "Cúpula de majólica nas proximidades",
+        "Casas em terraços",
+        "Barcos de passageiros"
+      ],
+      "melhor_estacao": "verão",
+      "custo_aprox_eur": 0,
+      "vegetacao": "seixos e buganvílias",
+      "texto": "Casas cor de pêssego sobem pela encosta em degraus. Na beira da água, ouçam os seixos rolar a cada onda.",
+      "dica": "Procure a faixa de praia livre para dispensar o aluguel de cadeiras."
+    },
+    {
+      "id": "fr_louvre",
+      "pais": "franca",
+      "cidade": "Paris",
+      "nome": "Museu do Louvre",
+      "coord": [
+        48.861,
+        2.33586
+      ],
+      "tipo": "museu",
+      "perfil": "ambos",
+      "resumo": "Veja a Mona Lisa e a Vitória de Samotrácia.",
+      "curiosidades": [
+        "Antigo palácio real",
+        "Pirâmide de I. M. Pei",
+        "Museu desde 1793",
+        "Três alas"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 32,
+      "vegetacao": "pátio de pedra",
+      "texto": "A pirâmide de vidro reflete as fachadas de pedra. Na escadaria Daru, as vestes de mármore da Vitória parecem enfunar ao vento.",
+      "dica": "Escolha duas galerias no mapa antes de entrar."
+    },
+    {
+      "id": "fr_versalhes",
+      "pais": "franca",
+      "cidade": "Versalhes",
+      "nome": "Palácio de Versalhes",
+      "coord": [
+        48.8047,
+        2.1203
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Percorra a Galeria dos Espelhos e os jardins.",
+      "curiosidades": [
+        "Corte de Luís XIV",
+        "Grande Canal",
+        "Jardins de Le Nôtre",
+        "Patrimônio Mundial"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 35,
+      "vegetacao": "jardins geométricos",
+      "texto": "Os espelhos multiplicam a luz das janelas voltadas para os jardins. Lá fora, caminhos de cascalho se abrem entre sebes aparadas.",
+      "dica": "Confira se o ingresso inclui os jardins no dia das fontes musicais."
+    },
+    {
+      "id": "fr_mont",
+      "pais": "franca",
+      "cidade": "Le Mont-Saint-Michel",
+      "nome": "Monte Saint-Michel",
+      "coord": [
+        48.6361,
+        -1.5115
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Suba a vila até a abadia da Normandia.",
+      "curiosidades": [
+        "Ilhota rochosa",
+        "Grandes marés",
+        "Tradição beneditina",
+        "Claustro elevado"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 16,
+      "vegetacao": "prados salgados",
+      "texto": "A silhueta da abadia cresce a cada passo pela passarela. Do alto, vejam os canais prateados serpenteando pela areia da baía.",
+      "dica": "Só atravesse os bancos de areia com guia local."
+    },
+    {
+      "id": "fr_arco",
+      "pais": "franca",
+      "cidade": "Paris",
+      "nome": "Arco do Triunfo",
+      "coord": [
+        48.873778,
+        2.295028
+      ],
+      "tipo": "mirante",
+      "perfil": "ambos",
+      "resumo": "Observe as avenidas que irradiam da praça Charles de Gaulle.",
+      "curiosidades": [
+        "Encomenda de Napoleão",
+        "Túmulo do Soldado Desconhecido",
+        "Inaugurado em 1836",
+        "Doze avenidas"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 22,
+      "vegetacao": "avenidas arborizadas",
+      "texto": "Relevos monumentais cobrem os pilares do arco. Do terraço, sigam a linha das árvores dos Champs-Élysées até a praça da Concórdia.",
+      "dica": "Use a passagem subterrânea para chegar ao arco."
+    },
+    {
+      "id": "fr_nice",
+      "pais": "franca",
+      "cidade": "Nice",
+      "nome": "Promenade des Anglais na Costa Azul",
+      "coord": [
+        43.69449,
+        7.25838
+      ],
+      "tipo": "praia",
+      "perfil": "ambos",
+      "resumo": "Passeie à beira-mar diante do Hotel Negresco.",
+      "curiosidades": [
+        "Baía dos Anjos",
+        "Cadeiras azuis",
+        "Praias de seixos",
+        "Orla mediterrânea"
+      ],
+      "melhor_estacao": "verão",
+      "custo_aprox_eur": 0,
+      "vegetacao": "palmeiras e seixos",
+      "texto": "A espuma branca estala nas pedras redondas. Sentem juntos de frente para o mar e acompanhem a curva azul da baía.",
+      "dica": "Leve sapatilhas aquáticas para entrar no mar."
+    },
+    {
+      "id": "fr_montmartre",
+      "pais": "franca",
+      "cidade": "Paris",
+      "nome": "Montmartre e Basílica do Sacré-Cœur",
+      "coord": [
+        48.8867,
+        2.3431
+      ],
+      "tipo": "bairro",
+      "perfil": "ambos",
+      "resumo": "Suba a colina e veja Paris da escadaria.",
+      "curiosidades": [
+        "Pedra branca",
+        "Mosaico na abside",
+        "Funicular próximo",
+        "Consagrada em 1919"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 0,
+      "vegetacao": "jardins em declive",
+      "texto": "Entre as árvores, as cúpulas brancas aparecem aos poucos. No alto, os telhados cinzentos se estendem muito além dos degraus.",
+      "dica": "Use o funicular para poupar a subida a pé."
+    },
+    {
+      "id": "fr_chambord",
+      "pais": "franca",
+      "cidade": "Chambord",
+      "nome": "Castelo de Chambord",
+      "coord": [
+        47.61611,
+        1.51722
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Experimente a escada de dupla hélice.",
+      "curiosidades": [
+        "Renascimento francês",
+        "Projeto de Francisco I",
+        "Vale do Loire",
+        "Parque murado"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 21,
+      "vegetacao": "bosque e jardins",
+      "texto": "Cada um pode subir por uma espiral e espiar o outro pelas aberturas. No terraço, chaminés esculpidas formam uma pequena cidade de pedra.",
+      "dica": "Reserve tempo para ver o reflexo do castelo no canal."
+    },
+    {
+      "id": "de_reichstag",
+      "pais": "alemanha",
+      "cidade": "Berlim",
+      "nome": "Reichstag",
+      "coord": [
+        52.51861,
+        3.37611
+      ],
+      "tipo": "mirante",
+      "perfil": "ambos",
+      "resumo": "Suba a rampa da cúpula do Parlamento.",
+      "curiosidades": [
+        "Sede do Bundestag",
+        "Cúpula de Norman Foster",
+        "Inaugurado em 1894",
+        "Terraço panorâmico"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 0,
+      "vegetacao": "gramado",
+      "texto": "Uma espiral de vidro envolve o cone de espelhos. Entre reflexos do céu, procurem o traçado do rio Spree.",
+      "dica": "Cadastre a visita antecipadamente no Bundestag e leve documento."
+    },
+    {
+      "id": "de_ilha",
+      "pais": "alemanha",
+      "cidade": "Berlim",
+      "nome": "Ilha dos Museus",
+      "coord": [
+        52.52139,
+        3.39556
+      ],
+      "tipo": "cultura",
+      "perfil": "ambos",
+      "resumo": "Caminhe entre as colunatas e as margens do Spree.",
+      "curiosidades": [
+        "Cinco museus",
+        "Patrimônio Mundial",
+        "Museu Bode na ponta norte",
+        "Altes Museum junto ao Lustgarten"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 0,
+      "vegetacao": "jardins ribeirinhos",
+      "texto": "A pedra das colunas ganha tons de mel ao sol. Atravessem a ponte para enquadrar a cúpula do Bode entre dois braços do rio.",
+      "dica": "O passeio externo é gratuito, com ingressos separados para os museus."
+    },
+    {
+      "id": "de_colonia",
+      "pais": "alemanha",
+      "cidade": "Colônia",
+      "nome": "Catedral de Colônia",
+      "coord": [
+        50.94139,
+        6.95833
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Veja os vitrais e o relicário dos Reis Magos.",
+      "curiosidades": [
+        "Duas torres góticas",
+        "Obras iniciadas em 1248",
+        "Concluída em 1880",
+        "Patrimônio Mundial"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 0,
+      "vegetacao": "praça pavimentada",
+      "texto": "As agulhas escuras despontam logo na saída da estação. Dentro da nave, manchas de luz colorida atravessam a pedra cinza.",
+      "dica": "Programe a visita turística fora das missas."
+    },
+    {
+      "id": "de_marienplatz",
+      "pais": "alemanha",
+      "cidade": "Munique",
+      "nome": "Marienplatz",
+      "coord": [
+        48.1373,
+        1.5755
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Assista ao carrilhão da Nova Prefeitura.",
+      "curiosidades": [
+        "Coluna de Maria",
+        "Antiga Prefeitura a leste",
+        "Fachada neogótica",
+        "Figuras mecânicas"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 0,
+      "vegetacao": "praça urbana",
+      "texto": "Ao som dos sinos, pequenos cavaleiros giram na torre. Recuem até o meio da praça para acompanhar também a dança dos tanoeiros.",
+      "dica": "Confira os horários do Glockenspiel antes de sair."
+    },
+    {
+      "id": "de_titisee",
+      "pais": "alemanha",
+      "cidade": "Titisee-Neustadt",
+      "nome": "Lago Titisee na Floresta Negra",
+      "coord": [
+        47.903,
+        8.154
+      ],
+      "tipo": "natureza",
+      "perfil": "ambos",
+      "resumo": "Passeie pela margem arborizada do lago.",
+      "curiosidades": [
+        "Origem glacial",
+        "Baden-Württemberg",
+        "Águas do Seebach",
+        "Região montanhosa"
+      ],
+      "melhor_estacao": "verão",
+      "custo_aprox_eur": 0,
+      "vegetacao": "coníferas",
+      "texto": "O cheiro de resina acompanha o caminho junto à água. Entre os troncos, vejam os barcos riscarem o reflexo das encostas.",
+      "dica": "Da estação Titisee, siga a sinalização para o lago."
+    },
+    {
+      "id": "de_romantica",
+      "pais": "alemanha",
+      "cidade": "Rothenburg ob der Tauber",
+      "nome": "Rota Romântica em Rothenburg",
+      "coord": [
+        49.3775,
+        10.179
+      ],
+      "tipo": "bairro",
+      "perfil": "ambos",
+      "resumo": "Saia da praça central rumo ao Plönlein.",
+      "curiosidades": [
+        "Cidade murada",
+        "Região da Francônia",
+        "Casas em enxaimel",
+        "Vale do Tauber"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 0,
+      "vegetacao": "floreiras",
+      "texto": "Vigas escuras riscam as fachadas em tons pastel. Na bifurcação, duas torres em alturas diferentes emolduram a pequena casa amarela.",
+      "dica": "Chegue cedo ao Plönlein para fotografar a rua vazia."
+    },
+    {
+      "id": "de_heidelberg",
+      "pais": "alemanha",
+      "cidade": "Heidelberg",
+      "nome": "Castelo de Heidelberg",
+      "coord": [
+        49.4106,
+        8.7153
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Explore as ruínas acima do rio Neckar.",
+      "curiosidades": [
+        "Arenito vermelho",
+        "Grande tonel de vinho",
+        "Antiga residência eleitoral",
+        "Museu da Farmácia"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 11,
+      "vegetacao": "bosque de encosta",
+      "texto": "Janelas sem vidro recortam o céu nas paredes avermelhadas. Do terraço, acompanhem a ponte antiga sobre o rio entre telhados cor de barro.",
+      "dica": "Pegue o funicular no Kornmarkt para evitar a ladeira."
+    },
+    {
+      "id": "nl_rijks",
+      "pais": "paises_baixos",
+      "cidade": "Amsterdã",
+      "nome": "Rijksmuseum",
+      "coord": [
+        52.36,
+        4.8853
+      ],
+      "tipo": "museu",
+      "perfil": "ambos",
+      "resumo": "Veja A Ronda Noturna e A Leiteira.",
+      "curiosidades": [
+        "Obras de Rembrandt",
+        "Telas de Vermeer",
+        "Edifício de Pierre Cuypers",
+        "Galeria de Honra"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 25,
+      "vegetacao": "jardins formais",
+      "texto": "Sob arcos pintados, a galeria conduz ao enorme retrato da guarda. Depois, aproximem-se da cena tranquila do leite caindo da jarra.",
+      "dica": "Localize a Galeria de Honra no mapa do segundo andar."
+    },
+    {
+      "id": "nl_anne",
+      "pais": "paises_baixos",
+      "cidade": "Amsterdã",
+      "nome": "Casa de Anne Frank",
+      "coord": [
+        52.37525,
+        4.88432
+      ],
+      "tipo": "museu",
+      "perfil": "ambos",
+      "resumo": "Conheça o anexo onde Anne escreveu seu diário.",
+      "curiosidades": [
+        "Canal Prinsengracht",
+        "Entrada atrás de uma estante",
+        "Oito pessoas escondidas",
+        "Museu aberto em 1960"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 18,
+      "vegetacao": "árvores do canal",
+      "texto": "A passagem estreita leva aos cômodos preservados sem móveis. Na parede do quarto, as imagens coladas por Anne dão uma dimensão pessoal ao relato da perseguição nazista.",
+      "dica": "Compre o ingresso com horário no site oficial."
+    },
+    {
+      "id": "nl_haia",
+      "pais": "paises_baixos",
+      "cidade": "Haia",
+      "nome": "Mauritshuis",
+      "coord": [
+        52.0804,
+        4.3143
+      ],
+      "tipo": "museu",
+      "perfil": "ambos",
+      "resumo": "Encontre a Moça com Brinco de Pérola em Haia.",
+      "curiosidades": [
+        "Palacete do século XVII",
+        "Acervo holandês",
+        "Junto ao Hofvijver",
+        "O Pintassilgo de Fabritius"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 21,
+      "vegetacao": "margem urbana",
+      "texto": "Salas pequenas convidam a olhar as telas de perto. Reparem como poucos pontos de tinta clara fazem a pérola de Vermeer brilhar.",
+      "dica": "Confira se a obra desejada está em exposição."
+    },
+    {
+      "id": "nl_keukenhof",
+      "pais": "paises_baixos",
+      "cidade": "Lisse",
+      "nome": "Jardins de Keukenhof",
+      "coord": [
+        52.271256,
+        4.546365
+      ],
+      "tipo": "parque",
+      "perfil": "ambos",
+      "resumo": "Passeie pelos canteiros de flores da primavera.",
+      "curiosidades": [
+        "Abertura sazonal",
+        "Flores de bulbo",
+        "Moinho de vento",
+        "Pavilhões florais"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 22,
+      "vegetacao": "tulipas e jacintos",
+      "texto": "Faixas de tulipas acompanham a curva do lago. Perto dos jacintos, o perfume doce se espalha pelas alamedas.",
+      "dica": "Confirme as datas da temporada antes de reservar a viagem."
+    },
+    {
+      "id": "nl_utrecht",
+      "pais": "paises_baixos",
+      "cidade": "Utrecht",
+      "nome": "Torre Dom de Utrecht",
+      "coord": [
+        52.09065,
+        5.1214
+      ],
+      "tipo": "mirante",
+      "perfil": "ambos",
+      "resumo": "Suba a torre para localizar os canais do centro.",
+      "curiosidades": [
+        "Campanário medieval",
+        "Cerca de 112 metros",
+        "Separada da catedral",
+        "Carrilhão"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 15,
+      "vegetacao": "praça arborizada",
+      "texto": "Degraus estreitos levam até sinos de bronze enormes. Lá em cima, procurem a curva do Oudegracht entre os telhados.",
+      "dica": "Reserve a subida guiada e conte com mais de 400 degraus."
+    },
+    {
+      "id": "nl_vangogh",
+      "pais": "paises_baixos",
+      "cidade": "Amsterdã",
+      "nome": "Museu Van Gogh",
+      "coord": [
+        52.3583,
+        4.8811
+      ],
+      "tipo": "museu",
+      "perfil": "ambos",
+      "resumo": "Compare autorretratos e girassóis de Van Gogh.",
+      "curiosidades": [
+        "Inaugurado em 1973",
+        "Cartas do pintor",
+        "Obras de contemporâneos",
+        "Acervo de desenhos"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 25,
+      "vegetacao": "gramados da Museumplein",
+      "texto": "Pinceladas espessas deixam sulcos na superfície das telas. Alternem entre perto e longe para ver os traços se unirem em rostos.",
+      "dica": "Reserve um horário online antes de ir."
+    },
+    {
+      "id": "nl_cubos",
+      "pais": "paises_baixos",
+      "cidade": "Roterdã",
+      "nome": "Casas Cubo",
+      "coord": [
+        51.92028,
+        4.49056
+      ],
+      "tipo": "bairro",
+      "perfil": "ambos",
+      "resumo": "Atravesse a passarela sob as casas inclinadas.",
+      "curiosidades": [
+        "Arquiteto Piet Blom",
+        "Cubos amarelos",
+        "Estação Blaak ao lado",
+        "Projeto inspirado em árvores"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 0,
+      "vegetacao": "passarelas urbanas",
+      "texto": "Paredes amarelas se projetam acima da passagem. Olhem para cima para descobrir pedaços triangulares de céu entre as janelas.",
+      "dica": "Fique nas áreas públicas, pois várias casas são residências."
+    },
+    {
+      "id": "uk_eye",
+      "pais": "reino_unido",
+      "cidade": "Londres",
+      "nome": "London Eye",
+      "coord": [
+        51.5033,
+        -0.1194
+      ],
+      "tipo": "mirante",
+      "perfil": "ambos",
+      "resumo": "Veja o Tâmisa do alto da roda panorâmica.",
+      "curiosidades": [
+        "135 metros de altura",
+        "32 cápsulas",
+        "Margem sul",
+        "Giro de cerca de meia hora"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 40,
+      "vegetacao": "jardins da margem sul",
+      "texto": "A cápsula sobe devagar sobre o rio. Observem os ônibus vermelhos encolherem na ponte de Westminster enquanto o Parlamento se revela por inteiro.",
+      "dica": "Prefira um dia de boa visibilidade."
+    },
+    {
+      "id": "uk_britanico",
+      "pais": "reino_unido",
+      "cidade": "Londres",
+      "nome": "Museu Britânico",
+      "coord": [
+        51.5194,
+        -0.1269
+      ],
+      "tipo": "museu",
+      "perfil": "ambos",
+      "resumo": "Visite a Pedra de Roseta e as galerias egípcias.",
+      "curiosidades": [
+        "Fundado em 1753",
+        "Bairro de Bloomsbury",
+        "Grande Pátio coberto",
+        "Antiga sala de leitura circular"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 0,
+      "vegetacao": "pátio coberto",
+      "texto": "A cobertura de vidro desenha uma rede de sombras no pátio. Na pedra escura, comparem as linhas de três sistemas de escrita.",
+      "dica": "Reserve a entrada gratuita e confira o mapa das salas abertas."
+    },
+    {
+      "id": "uk_stonehenge",
+      "pais": "reino_unido",
+      "cidade": "Amesbury",
+      "nome": "Stonehenge",
+      "coord": [
+        51.17889,
+        -1.82611
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Contorne o círculo pré-histórico na planície de Salisbury.",
+      "curiosidades": [
+        "Monumento neolítico",
+        "Alinhamento solar",
+        "Pedras vindas do País de Gales",
+        "Patrimônio Mundial"
+      ],
+      "melhor_estacao": "verão",
+      "custo_aprox_eur": 35,
+      "vegetacao": "campo aberto",
+      "texto": "Blocos cinzentos se destacam contra o capim baixo. Ao mudar de ângulo, vejam os vãos se abrirem e se fecharem no horizonte.",
+      "dica": "Leve uma camada corta-vento para o percurso exposto."
+    },
+    {
+      "id": "uk_edimburgo",
+      "pais": "reino_unido",
+      "cidade": "Edimburgo",
+      "nome": "Castelo de Edimburgo",
+      "coord": [
+        55.94861,
+        -3.20083
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Explore as defesas no alto da Royal Mile.",
+      "curiosidades": [
+        "Castle Rock",
+        "Capela de Santa Margarida",
+        "Canhão Mons Meg",
+        "Joias da Coroa escocesa"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 27,
+      "vegetacao": "rocha vulcânica",
+      "texto": "O caminho de pedra sobe entre baterias de canhões. Das muralhas, vejam as chaminés da cidade e o brilho distante do estuário.",
+      "dica": "Reserve a entrada pela internet para escolher o horário."
+    },
+    {
+      "id": "uk_bath",
+      "pais": "reino_unido",
+      "cidade": "Bath",
+      "nome": "Termas Romanas de Bath",
+      "coord": [
+        51.3809,
+        -2.3595
+      ],
+      "tipo": "museu",
+      "perfil": "ambos",
+      "resumo": "Conheça a piscina romana e a nascente quente.",
+      "curiosidades": [
+        "Antiga Aquae Sulis",
+        "Deusa Sulis Minerva",
+        "Canalização romana",
+        "Templo no complexo"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 35,
+      "vegetacao": "pátio de pedra",
+      "texto": "O vapor sobe da água verde nos dias frios. Nas galerias subterrâneas, escutem a corrente passando pelos antigos canais.",
+      "dica": "As piscinas arqueológicas são para observação, sem banho."
+    },
+    {
+      "id": "uk_oxford",
+      "pais": "reino_unido",
+      "cidade": "Oxford",
+      "nome": "Biblioteca Bodleiana de Oxford",
+      "coord": [
+        51.75389,
+        -1.25444
+      ],
+      "tipo": "cultura",
+      "perfil": "ambos",
+      "resumo": "Visite a Divinity School no conjunto universitário.",
+      "curiosidades": [
+        "Aberta como Bodleiana em 1602",
+        "Biblioteca de depósito legal",
+        "Sala do Duque Humfrey",
+        "Universidade de Oxford"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 15,
+      "vegetacao": "pátios universitários",
+      "texto": "Nervuras de pedra se cruzam no teto da antiga sala de aulas. Pelas janelas altas, a luz revela pequenos brasões esculpidos.",
+      "dica": "Escolha a visita guiada de acordo com as salas incluídas."
+    },
+    {
+      "id": "uk_york",
+      "pais": "reino_unido",
+      "cidade": "York",
+      "nome": "Catedral de York",
+      "coord": [
+        53.96194,
+        -1.08194
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Observe os vitrais medievais da York Minster.",
+      "curiosidades": [
+        "Estilo gótico",
+        "Grande Janela Leste",
+        "Transepto com rosácea",
+        "Sala capitular octogonal"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 24,
+      "vegetacao": "jardins urbanos",
+      "texto": "Vermelhos e azuis acendem a parede de vidro. Na sala capitular, procurem rostos curiosos esculpidos sob as pequenas coberturas de pedra.",
+      "dica": "Confira a programação de celebrações antes de ir."
+    },
+    {
+      "id": "gr_oia",
+      "pais": "grecia",
+      "cidade": "Oia",
+      "nome": "Castelo de Oia em Santorini",
+      "coord": [
+        36.4602,
+        25.3732
+      ],
+      "tipo": "mirante",
+      "perfil": "ambos",
+      "resumo": "Veja a caldeira das ruínas do castelo.",
+      "curiosidades": [
+        "Ilha das Cíclades",
+        "Fortificação veneziana",
+        "Casas escavadas na rocha",
+        "Vista para Thirassia"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 0,
+      "vegetacao": "encosta vulcânica",
+      "texto": "Escadas brancas descem em zigue-zague pelo penhasco. Ao entardecer, o reboco das casas ganha tons de damasco sobre o mar azul.",
+      "dica": "Chegue bem antes do pôr do sol para encontrar espaço."
+    },
+    {
+      "id": "gr_mykonos",
+      "pais": "grecia",
+      "cidade": "Mykonos",
+      "nome": "Moinhos de Mykonos",
+      "coord": [
+        37.4445,
+        5.3256
+      ],
+      "tipo": "mirante",
+      "perfil": "ambos",
+      "resumo": "Veja a Pequena Veneza dos moinhos de Kato Mili.",
+      "curiosidades": [
+        "Moinhos de vento",
+        "Torres caiadas",
+        "Antiga moagem de grãos",
+        "Mar Egeu"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 0,
+      "vegetacao": "capim seco",
+      "texto": "Telhados de palha coroam as torres redondas. Da colina, vejam as ondas quebrarem sob as varandas coloridas da orla.",
+      "dica": "Prenda o chapéu antes de subir ao descampado."
+    },
+    {
+      "id": "gr_meteora",
+      "pais": "grecia",
+      "cidade": "Kalambaka",
+      "nome": "Mosteiros de Meteora",
+      "coord": [
+        39.71417,
+        1.63111
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Visite mosteiros erguidos sobre pilares de rocha.",
+      "curiosidades": [
+        "Tessália",
+        "Tradição ortodoxa",
+        "Seis mosteiros ativos",
+        "Patrimônio Mundial"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 10,
+      "vegetacao": "bosque entre rochedos",
+      "texto": "Paredões cinzentos sobem quase na vertical acima das árvores. Entre dois penhascos, telhados de telha vermelha parecem suspensos no ar.",
+      "dica": "Confira os dias de fechamento de cada mosteiro."
+    },
+    {
+      "id": "gr_poseidon",
+      "pais": "grecia",
+      "cidade": "Sounion",
+      "nome": "Templo de Poseidon",
+      "coord": [
+        37.6502,
+        4.02455
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Contorne as colunas sobre o cabo Sounion.",
+      "curiosidades": [
+        "Século V a.C.",
+        "Ordem dórica",
+        "Dedicado ao deus do mar",
+        "Extremo sul da Ática"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 20,
+      "vegetacao": "arbustos costeiros",
+      "texto": "A brisa salgada atravessa as colunas de mármore. Sigam a trilha permitida para ver o azul do Egeu preencher os espaços entre elas.",
+      "dica": "Confira o horário da última entrada antes de planejar o entardecer."
+    },
+    {
+      "id": "gr_delfos",
+      "pais": "grecia",
+      "cidade": "Delfos",
+      "nome": "Santuário de Apolo em Delfos",
+      "coord": [
+        38.4823,
+        2.5013
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Suba a Via Sacra até o templo de Apolo.",
+      "curiosidades": [
+        "Oráculo da Pítia",
+        "Monte Parnaso",
+        "Tesouro dos Atenienses",
+        "Teatro antigo"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 20,
+      "vegetacao": "oliveiras e ciprestes",
+      "texto": "A trilha de pedra serpenteia entre ruínas e inscrições. Do teatro, vejam o vale se abrir em ondas de oliveiras prateadas.",
+      "dica": "Comece pelas ruínas antes que a encosta esquente."
+    },
+    {
+      "id": "gr_nafplio",
+      "pais": "grecia",
+      "cidade": "Nafplio",
+      "nome": "Praça Syntagma de Nafplio",
+      "coord": [
+        37.5659,
+        22.7968
+      ],
+      "tipo": "bairro",
+      "perfil": "ambos",
+      "resumo": "Explore as ruelas entre a praça e o porto.",
+      "curiosidades": [
+        "Península do Peloponeso",
+        "Antiga capital grega",
+        "Museu Arqueológico na praça",
+        "Influência veneziana"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 0,
+      "vegetacao": "árvores e vasos",
+      "texto": "Mesas de cafés ocupam as bordas da praça de pedra. Sigam pelas ruas floridas até avistar a fortaleza de Bourtzi na água.",
+      "dica": "Faça o trecho até a orla a pé pelo centro antigo."
+    },
+    {
+      "id": "gr_rodes",
+      "pais": "grecia",
+      "cidade": "Rodes",
+      "nome": "Palácio do Grão-Mestre",
+      "coord": [
+        36.445694,
+        8.224111
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Percorra o palácio no alto da Rua dos Cavaleiros.",
+      "curiosidades": [
+        "Ordem dos Hospitalários",
+        "Reconstrução italiana",
+        "Mosaicos de Kos",
+        "Cidade medieval murada"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 20,
+      "vegetacao": "pátio de pedra",
+      "texto": "Torres redondas guardam a passagem para o pátio. Nos salões, pequenos fragmentos de pedra compõem figuras e desenhos no piso.",
+      "dica": "Use sapatos baixos para as ruas de pedrinhas."
+    },
+    {
+      "id": "cz_castelo",
+      "pais": "republica_tcheca",
+      "cidade": "Praga",
+      "nome": "Castelo de Praga",
+      "coord": [
+        50.08975,
+        14.3984
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Visite a Catedral de São Vito e a Viela Dourada.",
+      "curiosidades": [
+        "Sede presidencial",
+        "Antigo Palácio Real",
+        "Basílica de São Jorge",
+        "Bairro de Hradčany"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 19,
+      "vegetacao": "jardins e pátios",
+      "texto": "As torres da catedral despontam sobre os pátios. Na Viela Dourada, portas baixas se abrem em casas de cores vivas.",
+      "dica": "Confira quais edifícios fazem parte do circuito comprado."
+    },
+    {
+      "id": "cz_krumlov",
+      "pais": "republica_tcheca",
+      "cidade": "Český Krumlov",
+      "nome": "Centro histórico de Český Krumlov",
+      "coord": [
+        48.81111,
+        4.31528
+      ],
+      "tipo": "bairro",
+      "perfil": "ambos",
+      "resumo": "Atravesse as pontes na curva do rio Moldava.",
+      "curiosidades": [
+        "Sul da Boêmia",
+        "Torre pintada do castelo",
+        "Traçado medieval",
+        "Patrimônio Mundial"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 0,
+      "vegetacao": "margens arborizadas",
+      "texto": "O rio abraça as fachadas claras do centro. Parem numa ponte para ouvir a água passar pelas pequenas barragens.",
+      "dica": "Passe a noite na cidade para caminhar cedo pelas ruas tranquilas."
+    },
+    {
+      "id": "cz_josefov",
+      "pais": "republica_tcheca",
+      "cidade": "Praga",
+      "nome": "Bairro Judeu de Josefov",
+      "coord": [
+        50.08972,
+        4.41861
+      ],
+      "tipo": "bairro",
+      "perfil": "ambos",
+      "resumo": "Caminhe entre as sinagogas históricas de Josefov.",
+      "curiosidades": [
+        "Antigo gueto",
+        "Sinagoga Velha-Nova",
+        "Antigo Cemitério Judaico",
+        "Relógio com letras hebraicas"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 0,
+      "vegetacao": "ruas arborizadas",
+      "texto": "A fachada rendilhada da Sinagoga Espanhola contrasta com os telhados íngremes da Velha-Nova. Na antiga prefeitura judaica, procurem os dois relógios.",
+      "dica": "Para visitar os interiores pagos, evite sábados e feriados judaicos."
+    },
+    {
+      "id": "cz_sedlec",
+      "pais": "republica_tcheca",
+      "cidade": "Kutná Hora",
+      "nome": "Ossário de Sedlec",
+      "coord": [
+        49.96194,
+        5.28833
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Conheça a capela funerária de Sedlec.",
+      "curiosidades": [
+        "Sob a Igreja de Todos os Santos",
+        "Restos mortais humanos",
+        "Brasão dos Schwarzenberg",
+        "Arranjo de František Rint"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 10,
+      "vegetacao": "cemitério arborizado",
+      "texto": "A escada desce a uma capela de luz baixa. O lustre e os ornamentos feitos de ossos convidam a uma visita silenciosa e respeitosa.",
+      "dica": "Guarde a câmera, pois fotografias internas são proibidas."
+    },
+    {
+      "id": "cz_vary",
+      "pais": "republica_tcheca",
+      "cidade": "Karlovy Vary",
+      "nome": "Colunata do Moinho de Karlovy Vary",
+      "coord": [
+        50.2253,
+        12.8818
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Caminhe entre as fontes termais da colunata.",
+      "curiosidades": [
+        "Estilo neorrenascentista",
+        "Projeto de Josef Zítek",
+        "Rio Teplá",
+        "Cidade termal da Boêmia"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 0,
+      "vegetacao": "árvores ribeirinhas",
+      "texto": "Fileiras de colunas abrigam o passeio ao longo do rio. Entre as fontes, ouçam a água quente cair nas bacias de pedra.",
+      "dica": "Leia as placas de temperatura antes de se aproximar da água."
+    },
+    {
+      "id": "cz_petrin",
+      "pais": "republica_tcheca",
+      "cidade": "Praga",
+      "nome": "Torre de Petřín",
+      "coord": [
+        50.0835444,
+        4.39505
+      ],
+      "tipo": "mirante",
+      "perfil": "ambos",
+      "resumo": "Veja as pontes de Praga acima das copas.",
+      "curiosidades": [
+        "Inaugurada em 1891",
+        "Estrutura metálica",
+        "Inspirada na Torre Eiffel",
+        "Colina de Petřín"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 10,
+      "vegetacao": "roseiras e bosque",
+      "texto": "A escada contorna a trama de ferro da torre. Do alto, procurem os telhados vermelhos de Malá Strana junto ao Moldava.",
+      "dica": "Leve água se subir a colina a pé."
+    },
+    {
+      "id": "cz_dancante",
+      "pais": "republica_tcheca",
+      "cidade": "Praga",
+      "nome": "Casa Dançante",
+      "coord": [
+        50.07556,
+        4.41417
+      ],
+      "tipo": "cultura",
+      "perfil": "ambos",
+      "resumo": "Observe a dupla de torres curvas na margem do rio.",
+      "curiosidades": [
+        "Projeto de Frank Gehry e Vlado Milunić",
+        "Concluída em 1996",
+        "Apelido Fred e Ginger",
+        "Torre de vidro"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 0,
+      "vegetacao": "calçada ribeirinha",
+      "texto": "Uma cintura de vidro parece se apoiar na torre vizinha. Caminhem até a ponte Jirásek para ver a fachada inteira em movimento aparente.",
+      "dica": "Fotografe da calçada da ponte sem entrar na ciclovia."
+    },
+    {
+      "id": "hu_parlamento",
+      "pais": "hungria",
+      "cidade": "Budapeste",
+      "nome": "Parlamento Húngaro",
+      "coord": [
+        47.50694,
+        9.04556
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Conheça a escadaria e a sala da cúpula.",
+      "curiosidades": [
+        "Margem de Peste",
+        "Estilo neogótico",
+        "Santa Coroa húngara",
+        "Projeto de Imre Steindl"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 35,
+      "vegetacao": "jardins da praça",
+      "texto": "Tapetes vermelhos acompanham a escadaria dourada. Sob a cúpula, figuras de antigos governantes cercam as insígnias reais.",
+      "dica": "Reserve pelo canal oficial e confira a tarifa aplicável à sua cidadania."
+    },
+    {
+      "id": "hu_termas",
+      "pais": "hungria",
+      "cidade": "Budapeste",
+      "nome": "Termas Széchenyi",
+      "coord": [
+        47.51861,
+        9.08194
+      ],
+      "tipo": "cultura",
+      "perfil": "ambos",
+      "resumo": "Relaxe nas piscinas externas do Parque da Cidade.",
+      "curiosidades": [
+        "Complexo termal",
+        "Inaugurado em 1913",
+        "Arquitetura neobarroca",
+        "Piscinas internas"
+      ],
+      "melhor_estacao": "inverno",
+      "custo_aprox_eur": 38,
+      "vegetacao": "parque arborizado",
+      "texto": "O vapor se enrola diante das fachadas amarelas. Na água quente, escutem o borbulhar dos jatos enquanto o ar frio toca o rosto.",
+      "dica": "Leve chinelos e toalha, além de touca para a piscina de natação."
+    },
+    {
+      "id": "hu_buda",
+      "pais": "hungria",
+      "cidade": "Budapeste",
+      "nome": "Castelo de Buda",
+      "coord": [
+        47.49611,
+        9.03972
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Percorra os pátios do antigo palácio real.",
+      "curiosidades": [
+        "Colina de Buda",
+        "Galeria Nacional Húngara",
+        "Fonte de Matias",
+        "Vista do Danúbio"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 0,
+      "vegetacao": "jardins palacianos",
+      "texto": "Portões de ferro se abrem para terraços de pedra. Na balaustrada, sigam os barcos que passam sob a Ponte das Correntes.",
+      "dica": "Confira os desvios de obras antes de escolher o acesso."
+    },
+    {
+      "id": "hu_estevao",
+      "pais": "hungria",
+      "cidade": "Budapeste",
+      "nome": "Basílica de Santo Estêvão",
+      "coord": [
+        47.500833,
+        9.053889
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Admire a cúpula e os mosaicos da basílica.",
+      "curiosidades": [
+        "Primeiro rei da Hungria",
+        "Relíquia da Santa Mão Direita",
+        "Consagrada em 1905",
+        "96 metros de altura"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 7,
+      "vegetacao": "praça pavimentada",
+      "texto": "Mármores avermelhados contrastam com os detalhes dourados. Do centro da nave, olhem para as figuras iluminadas da cúpula.",
+      "dica": "O mirante exige ingresso específico."
+    },
+    {
+      "id": "hu_margarida",
+      "pais": "hungria",
+      "cidade": "Budapeste",
+      "nome": "Ilha Margarida",
+      "coord": [
+        47.5275,
+        9.0475
+      ],
+      "tipo": "parque",
+      "perfil": "ambos",
+      "resumo": "Cruze a ilha pelas alamedas do Danúbio.",
+      "curiosidades": [
+        "Ruínas dominicanas",
+        "Jardim japonês",
+        "Fonte musical",
+        "Pista de corrida"
+      ],
+      "melhor_estacao": "verão",
+      "custo_aprox_eur": 0,
+      "vegetacao": "gramados e árvores",
+      "texto": "Copas largas fazem sombra sobre os caminhos. Entre as ruínas do convento, o barulho da cidade dá lugar ao canto dos pássaros.",
+      "dica": "Entre pela Ponte Margarida para começar perto da fonte."
+    },
+    {
+      "id": "hu_herois",
+      "pais": "hungria",
+      "cidade": "Budapeste",
+      "nome": "Praça dos Heróis",
+      "coord": [
+        47.515,
+        9.07778
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Veja as estátuas do Monumento do Milênio.",
+      "curiosidades": [
+        "Avenida Andrássy",
+        "Arcanjo Gabriel",
+        "Sete chefes magiares",
+        "Museu de Belas Artes ao lado"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 0,
+      "vegetacao": "esplanada de pedra",
+      "texto": "Uma coluna alta domina a praça aberta. Atrás dos cavalos de bronze, duas colunatas curvas reúnem figuras da história húngara.",
+      "dica": "Combine a visita com o parque logo atrás da praça."
+    },
+    {
+      "id": "hu_dohany",
+      "pais": "hungria",
+      "cidade": "Budapeste",
+      "nome": "Grande Sinagoga da Rua Dohány",
+      "coord": [
+        47.49583,
+        9.06083
+      ],
+      "tipo": "cultura",
+      "perfil": "ambos",
+      "resumo": "Conheça a sinagoga e o memorial no jardim.",
+      "curiosidades": [
+        "Estilo mourisco",
+        "Inaugurada em 1859",
+        "Torres gêmeas",
+        "Museu Judaico no complexo"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 32,
+      "vegetacao": "jardim memorial",
+      "texto": "Faixas de tijolos desenham a fachada sob duas cúpulas. No jardim, folhas metálicas gravadas com nomes pendem do salgueiro memorial.",
+      "dica": "Confira o calendário judaico e evite programar a visita no sábado."
+    },
+    {
+      "id": "hr_muralhas",
+      "pais": "croacia",
+      "cidade": "Dubrovnik",
+      "nome": "Muralhas de Dubrovnik",
+      "coord": [
+        42.6416,
+        18.1071
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Percorra as defesas a partir do Portão de Pile.",
+      "curiosidades": [
+        "Circuito de quase dois quilômetros",
+        "Torre Minčeta",
+        "Forte Bokar",
+        "Antiga República de Ragusa"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 40,
+      "vegetacao": "rocha costeira",
+      "texto": "De um lado, telhas alaranjadas cobrem as vielas. Do outro, o Adriático bate na base dos paredões de pedra.",
+      "dica": "Leve água e comece cedo, pois há pouca sombra."
+    },
+    {
+      "id": "hr_orgao",
+      "pais": "croacia",
+      "cidade": "Zadar",
+      "nome": "Órgão do Mar",
+      "coord": [
+        44.11722,
+        5.22
+      ],
+      "tipo": "cultura",
+      "perfil": "ambos",
+      "resumo": "Ouça as notas produzidas pelas ondas.",
+      "curiosidades": [
+        "Projeto de Nikola Bašić",
+        "Inaugurado em 2005",
+        "Tubos sob a escadaria",
+        "Saudação ao Sol ao lado"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 0,
+      "vegetacao": "degraus de pedra",
+      "texto": "O mar empurra o ar pelos tubos e acordes graves saem da pedra. Sentem em pontos diferentes para perceber a mudança de som.",
+      "dica": "Fique nos degraus secos quando o mar estiver agitado."
+    },
+    {
+      "id": "hr_rovinj",
+      "pais": "croacia",
+      "cidade": "Rovinj",
+      "nome": "Centro antigo de Rovinj",
+      "coord": [
+        45.0832,
+        13.6311
+      ],
+      "tipo": "bairro",
+      "perfil": "ambos",
+      "resumo": "Suba até a Igreja de Santa Eufêmia.",
+      "curiosidades": [
+        "Península da Ístria",
+        "Herança veneziana",
+        "Campanário alto",
+        "Rua Grisia"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 0,
+      "vegetacao": "vasos e trepadeiras",
+      "texto": "O calcário polido brilha entre as casas estreitas. No alto, a brisa traz o cheiro do mar até o largo da igreja.",
+      "dica": "Use solado aderente nas pedras lisas da subida."
+    },
+    {
+      "id": "hr_hvar",
+      "pais": "croacia",
+      "cidade": "Hvar",
+      "nome": "Praça de Santo Estêvão em Hvar",
+      "coord": [
+        43.1724,
+        16.4429
+      ],
+      "tipo": "bairro",
+      "perfil": "ambos",
+      "resumo": "Atravesse a praça da catedral até o porto.",
+      "curiosidades": [
+        "Ilha da Dalmácia",
+        "Nome local Pjaca",
+        "Arsenal histórico",
+        "Fortaleza acima da vila"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 0,
+      "vegetacao": "palmeiras no cais",
+      "texto": "A pedra clara reflete a luz nas fachadas da praça. Ao caminhar até o cais, ouçam o tilintar dos mastros dos veleiros.",
+      "dica": "Confira se o barco chega à cidade de Hvar ou a Stari Grad."
+    },
+    {
+      "id": "hr_pula",
+      "pais": "croacia",
+      "cidade": "Pula",
+      "nome": "Anfiteatro de Pula",
+      "coord": [
+        44.8732,
+        13.85
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Explore as arquibancadas e as galerias subterrâneas.",
+      "curiosidades": [
+        "Arena romana",
+        "Combates de gladiadores",
+        "Quatro torres laterais",
+        "Construção em calcário"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 12,
+      "vegetacao": "árvores esparsas",
+      "texto": "Grandes arcos deixam passar recortes do céu e do porto. Desçam às galerias para ver antigas ânforas à meia-luz.",
+      "dica": "Confira a agenda de espetáculos que podem alterar a visita."
+    },
+    {
+      "id": "hr_krka",
+      "pais": "croacia",
+      "cidade": "Lozovac",
+      "nome": "Cachoeiras de Skradinski Buk no Krka",
+      "coord": [
+        43.80426,
+        15.96439
+      ],
+      "tipo": "natureza",
+      "perfil": "ambos",
+      "resumo": "Siga as passarelas sobre os canais do Krka.",
+      "curiosidades": [
+        "Barreiras de travertino",
+        "Antigos moinhos",
+        "Parque nacional",
+        "Dalmácia"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 40,
+      "vegetacao": "mata ribeirinha",
+      "texto": "A água corre sob as tábuas entre raízes e pequenos peixes. Perto da queda principal, o ruído cresce e a névoa refresca o rosto.",
+      "dica": "Respeite a proibição de banho em Skradinski Buk."
+    },
+    {
+      "id": "hr_zlatni",
+      "pais": "croacia",
+      "cidade": "Bol",
+      "nome": "Praia Zlatni Rat",
+      "coord": [
+        43.25583,
+        6.6338
+      ],
+      "tipo": "praia",
+      "perfil": "ambos",
+      "resumo": "Caminhe até a ponta da praia na ilha de Brač.",
+      "curiosidades": [
+        "Conhecida como Chifre de Ouro",
+        "Forma variável",
+        "Correntes marítimas",
+        "Canal de Hvar"
+      ],
+      "melhor_estacao": "verão",
+      "custo_aprox_eur": 0,
+      "vegetacao": "pinheiros e seixos",
+      "texto": "Uma língua de seixos claros avança pelo mar transparente. Comparem os dois lados da ponta para ver como o vento muda as ondas.",
+      "dica": "Leve calçado aquático para caminhar sobre os seixos."
+    },
+    {
+      "id": "pl_cracovia",
+      "pais": "polonia",
+      "cidade": "Cracóvia",
+      "nome": "Cidade Velha de Cracóvia",
+      "coord": [
+        50.06489,
+        19.94136
+      ],
+      "tipo": "bairro",
+      "perfil": "ambos",
+      "resumo": "Siga da Porta de São Floriano pela rua Floriańska.",
+      "curiosidades": [
+        "Barbacã medieval",
+        "Antiga Rota Real",
+        "Muralhas preservadas em parte",
+        "Centro histórico da UNESCO"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 0,
+      "vegetacao": "cinturão verde do Planty",
+      "texto": "Atravessem o arco de pedra e sigam pela rua de fachadas estreitas. Ao fundo, as torres desiguais de Santa Maria anunciam a praça central.",
+      "dica": "Comece pelo Barbacã para ver a antiga defesa por fora."
+    },
+    {
+      "id": "pl_auschwitz",
+      "pais": "polonia",
+      "cidade": "Oświęcim",
+      "nome": "Memorial e Museu Auschwitz-Birkenau",
+      "coord": [
+        50.02708,
+        19.2032
+      ],
+      "tipo": "museu",
+      "perfil": "ambos",
+      "resumo": "Visite Auschwitz I e Birkenau com um educador.",
+      "curiosidades": [
+        "Complexo nazista de concentração e extermínio",
+        "Polônia ocupada pela Alemanha",
+        "Museu criado em 1947",
+        "Patrimônio Mundial"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 30,
+      "vegetacao": "alamedas e campos",
+      "texto": "Em Auschwitz I, documentos e objetos pessoais ajudam a conhecer as histórias das vítimas. Em Birkenau, o percurso pelos trilhos e barracões pede tempo para reflexão e silêncio.",
+      "dica": "Reserve a visita educativa paga no site oficial e separe pelo menos meio dia para os dois locais."
+    },
+    {
+      "id": "pl_sal",
+      "pais": "polonia",
+      "cidade": "Wieliczka",
+      "nome": "Mina de Sal de Wieliczka",
+      "coord": [
+        49.97917,
+        0.06389
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Desça até a capela de Santa Kinga.",
+      "curiosidades": [
+        "Sal-gema",
+        "Lagos subterrâneos",
+        "Esculturas de sal",
+        "Patrimônio Mundial"
+      ],
+      "melhor_estacao": "outono",
+      "custo_aprox_eur": 35,
+      "vegetacao": "galerias subterrâneas",
+      "texto": "A escada de madeira desce até corredores de rocha cinzenta. Na capela, lustres de cristais de sal iluminam relevos esculpidos nas paredes.",
+      "dica": "Leve um casaco leve mesmo no verão."
+    },
+    {
+      "id": "pl_varsovia",
+      "pais": "polonia",
+      "cidade": "Varsóvia",
+      "nome": "Cidade Velha de Varsóvia",
+      "coord": [
+        52.2497,
+        1.0122
+      ],
+      "tipo": "bairro",
+      "perfil": "ambos",
+      "resumo": "Procure a sereia na antiga praça do mercado.",
+      "curiosidades": [
+        "Reconstrução após a Segunda Guerra Mundial",
+        "Barbacã próximo",
+        "Sereia com espada e escudo",
+        "Patrimônio Mundial"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 0,
+      "vegetacao": "praça de pedra",
+      "texto": "Fachadas estreitas em tons de ocre e verde cercam a praça. Observem os desenhos pintados entre as janelas antes de seguir para as muralhas.",
+      "dica": "Compare as fachadas com fotos históricas no Museu de Varsóvia."
+    },
+    {
+      "id": "pl_gdansk",
+      "pais": "polonia",
+      "cidade": "Gdańsk",
+      "nome": "Longo Mercado de Gdańsk",
+      "coord": [
+        54.3483,
+        18.654
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Siga da Fonte de Netuno até o Portão Verde.",
+      "curiosidades": [
+        "Nome local Długi Targ",
+        "Corte de Artus",
+        "Rota Real",
+        "Passado hanseático"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 0,
+      "vegetacao": "rua de pedestres",
+      "texto": "Frontões recortados e janelas altas acompanham a caminhada. Depois do arco do Portão Verde, a rua se abre para os barcos do Motława.",
+      "dica": "Volte pelo cais para observar as fachadas do outro lado do rio."
+    },
+    {
+      "id": "pl_zakopane",
+      "pais": "polonia",
+      "cidade": "Zakopane",
+      "nome": "Rua Krupówki em Zakopane",
+      "coord": [
+        49.2936,
+        19.955
+      ],
+      "tipo": "bairro",
+      "perfil": "ambos",
+      "resumo": "Passeie pelo centro aos pés dos Montes Tatra.",
+      "curiosidades": [
+        "Sul da Polônia",
+        "Região de Podhale",
+        "Arquitetura de madeira",
+        "Tradição do queijo oscypek"
+      ],
+      "melhor_estacao": "verão",
+      "custo_aprox_eur": 0,
+      "vegetacao": "coníferas nos arredores",
+      "texto": "Telhados inclinados e varandas de madeira acompanham a rua de pedestres. Perto das bancas, o cheiro de queijo defumado se mistura ao ar frio da montanha.",
+      "dica": "Visite cedo para caminhar antes do movimento das lojas."
+    },
+    {
+      "id": "pl_wroclaw",
+      "pais": "polonia",
+      "cidade": "Wrocław",
+      "nome": "Praça do Mercado de Wrocław",
+      "coord": [
+        51.11,
+        17.03194
+      ],
+      "tipo": "histórico",
+      "perfil": "ambos",
+      "resumo": "Procure pequenos anões de bronze ao redor da prefeitura.",
+      "curiosidades": [
+        "Nome local Rynek",
+        "Antiga prefeitura gótica",
+        "Relógio astronômico",
+        "Região da Silésia"
+      ],
+      "melhor_estacao": "primavera",
+      "custo_aprox_eur": 0,
+      "vegetacao": "praça pavimentada",
+      "texto": "Fileiras de casas coloridas contornam a praça. Alternem o olhar entre os pináculos da prefeitura e as pequenas esculturas junto às portas.",
+      "dica": "Pegue um mapa dos anões no centro de informações turísticas."
     }
   ]
 }
